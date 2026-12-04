@@ -221,7 +221,7 @@ export const projects = [
     chapters: [
       {
         title: 'Ideenfindung',
-        text: 'Für die Ausstellung „LIMINALITÄT“ mit Julia Mamani und Cara Brüggendieck. Thema: Heimat, zwischen Selbstaufopferung und Selbstbestimmung.',
+        text: 'Für die Ausstellung „LIMINALITÄT“ mit Julia Mamani und Cara Brüggendieck. Thema: Heimat, zwischen Selbstaufopferung und Selbstbestimmung. Den Titel habe ich zuerst bei Likana Cana gelesen.',
         files: [],
         textOnly: true,
       },
