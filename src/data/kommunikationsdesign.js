@@ -198,14 +198,14 @@ export const projects = [
       },
       {
         title: 'Victorious',
-        text: 'Szenen der Serie „Victorious“ nachgestellt, von mir konzipiert, gedreht und geschnitten.',
+        text: 'Geplante Kampagne.',
         files: ['socialmediaauftritt'],
         layout: 'track',
       },
       {
         title: 'Kampagne zum Schulende',
         text: 'Plakate, die Schüler „attackieren“, und ein Stempel zum „Sodamisieren“.',
-        files: ['plakat-01', 'plakat-02', 'plakat-03', 'plakat-alt'],
+        files: ['plakat-01', 'plakat-02', 'plakat-alt'],
         layout: 'grid',
       },
       {
