@@ -17,15 +17,15 @@ export const game = {
     kategorie: {
       title: 'Game',
       kurz: 'Games and game design.',
-      lead: 'Games from game jams and seminars — Botlnick runs right in the browser.',
+      lead: 'Two games, both playable here in the browser: a 3D game from a four-day game jam and a story game from a seminar.',
       schritte: [
         {
           title: 'Define the feel',
-          text: 'Before anything is built, it has to be clear how the game should feel — eerie, playful, calm.',
+          text: 'Before anything gets built, we decide how the game should feel. For Botlnick that meant empty rooms, reverb and silence.',
         },
         {
           title: 'Build the world',
-          text: 'The world is built in Blender — our own assets rather than bought ones, as many as the time allows.',
+          text: 'The world gets built in Blender. Our own assets come before bought ones, as far as time allows.',
         },
         {
           title: 'Make it playable',
@@ -33,25 +33,26 @@ export const game = {
         },
         {
           title: 'Test and refine',
-          text: 'Let others play, watch, improve — until difficulty and pace are right.',
+          text: 'Let others play, watch and fix things until difficulty and pace feel right.',
         },
       ],
     },
     projekte: {
       'botlnick-gamejam': {
-        subtitle: 'Four days of game jam — an exploration game in Godot',
+        subtitle: 'An exploration game in Godot, built in a four-day game jam',
         description:
-          'Nick collects deposit bottles in an empty building and unlocks abilities with them in ' +
-          'Godot. Made at the game jam with Prof. Christoph Müller and Julien Trübiger.',
+          'Nick collects deposit bottles in an empty building and uses them to unlock ' +
+          'abilities until he finds the way out. What everyone else treats as rubbish is the ' +
+          'currency here.',
         role: 'Game design, 3D, level design, documentation',
         pull: 'What others throw away is what the player needs.',
       },
       umakeitgram: {
-        subtitle: 'Video game — final project “Media Counter-Cultures”',
+        subtitle: 'A game in 166 steps',
         description:
           'A video game about an AI assistant “supporting” someone fresh out of school in ' +
-          'building a social media career. At every fork you decide yourself — and the bar ' +
-          'along the bottom keeps count.',
+          'building a social media career. At every fork you decide, and the bar along the ' +
+          'bottom keeps count.',
         role: 'Concept, story, game design',
         client: 'Furtwangen University, course “Media Counter-Cultures”',
         pull: 'You are the result of the experiment.',

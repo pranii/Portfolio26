@@ -16,7 +16,7 @@
 export const category = {
   slug: 'creative-technology',
   title: 'Creative Technology',
-  lead: 'Installationen, Interaktion und Prototypen — Arbeiten, in denen Technik zum Material wird.', // TODO
+  lead: 'Installationen, Interaktion und Prototypen. Zum Beispiel ein Automat, an dem zwei Fremde gleichzeitig drücken müssen, oder ein Hörsaal, in dem ein Ton endlos steigt.',
   /**
    * "So gehe ich vor" — erscheint unter dem Karussell. Vier Schritte
    * sind ideal, mehr oder weniger geht auch.
@@ -25,19 +25,19 @@ export const category = {
     // TODO: eigene Formulierung
     {
       title: 'Eine Frage finden',
-      text: 'Am Anfang steht ein Gefühl oder eine Beobachtung, nicht die Technik. Erst wenn klar ist, was jemand erleben soll, suche ich das Werkzeug dafür.',
+      text: 'Ich fange mit einer Beobachtung an, etwa damit, wie misstrauisch sich zwei Fremde auf einer Treppe begegnen. Das Werkzeug suche ich erst, wenn klar ist, was jemand erleben soll.',
     },
     {
       title: 'Schnell bauen',
-      text: 'Billige Prototypen aus Raspberry Pi, TouchDesigner oder Pappe — lieber zehn grobe Versuche als ein perfekter.',
+      text: 'Die ersten Versuche kosten fast nichts: Papier, Kreide, ein Raspberry Pi, eine Szene in TouchDesigner. Bei In Lak’ech hat Kreide auf Asphalt kaum jemanden angehalten, und das wollte ich früh wissen.',
     },
     {
       title: 'Mit Menschen testen',
-      text: 'Ich lasse andere ausprobieren und schaue zu. Was sie tun, sagt mehr als das, was sie darüber sagen.',
+      text: 'Ich lasse andere ausprobieren und schaue zu, statt sie hinterher zu befragen. Bei Inner Flow hat erst eine Testsitzung gezeigt, dass Ampelfarben Gefühle in richtig und falsch sortieren.',
     },
     {
       title: 'Den Raum gestalten',
-      text: 'Licht, Ton, Wege und Ablauf entscheiden, ob die Technik verschwindet und nur das Erlebnis bleibt.',
+      text: 'Licht, Ton und Wegführung plane ich so genau wie die Technik. Bei Multi Shepard führt nur ein Weg durch den Hörsaal, also hört jeder denselben Ton auf derselben Strecke.',
     },
   ],
   /**
@@ -65,13 +65,13 @@ export const projects = [
     subtitle: 'Take It All Off // Break the Silence',
     cover: 'header',
     description:
-      'Rreth — albanisch für Kreis — läuft seit 2020: angefangen mit einem kleinen Magazin, ' +
-      'daraus eine begehbare Videoinstallation über die komplexe posttraumatische ' +
-      'Belastungsstörung, und 2028 eine Ausstellung, die beides zusammenbringt.',
+      'Rreth heißt auf Albanisch Kreis. Das Projekt läuft seit 2020: Erst war es ein kleines ' +
+      'Magazin, dann eine begehbare Videoinstallation über die komplexe posttraumatische ' +
+      'Belastungsstörung. 2028 soll eine Ausstellung beides zusammenbringen.',
     year: '2020–2025',
     role: 'Konzeption, Recherche, Regie, Videoschnitt, Sounddesign, Rauminstallation',
     kontext:
-      'Bachelorthesis 2023, Online Medien — fortgeführt 2025 im Master Design Interaktiver ' +
+      'Bachelorthesis 2023, Online Medien, fortgeführt 2025 im Master Design Interaktiver ' +
       'Medien, Hochschule Furtwangen',
     tools: [
       'Premiere Pro',
@@ -94,13 +94,12 @@ export const projects = [
       {
         title: 'Meine These',
         text:
-          'Einen Raum schaffen, in dem Schweigen nicht mehr schützt, sondern offenlegt. ' +
-          '„Take It All Off // Break the Silence" verwandelt Verletzlichkeit in kollektive ' +
-          'Stärke — Verbindung entsteht erst, wenn wir aufhören, unsere Emotionen zu ' +
-          'verstecken. Den Anlass gibt eine Diagnose, die kaum jemand kennt: Die komplexe ' +
-          'posttraumatische Belastungsstörung steht erst seit der ICD-11 als eigenständige ' +
-          'Erkrankung da. Wer betroffen ist, hat selten ein Wort dafür. Die Frage war nie, ' +
-          'wie man darüber aufklärt, sondern wie man es spürbar macht.',
+          'Die komplexe posttraumatische Belastungsstörung steht erst seit der ICD-11 als ' +
+          'eigene Diagnose im Katalog, und wer betroffen ist, hat selten ein Wort dafür. ' +
+          '„Take It All Off // Break the Silence" baut deshalb einen Raum, in dem Schweigen ' +
+          'offenlegt, statt zu schützen. Meine These: Verbindung zwischen Menschen entsteht ' +
+          'erst, wenn wir aufhören, unsere Gefühle zu verstecken. Darüber aufzuklären reicht ' +
+          'mir nicht, man soll es im Raum spüren.',
         files: [],
         textOnly: true,
       },
@@ -108,7 +107,7 @@ export const projects = [
         title: 'Das Magazin',
         text:
           'Das Heft führt durch die Modelle hinter der Arbeit: Freuds Instanzenmodell, die ' +
-          'vier Reaktionstypen — Fight, Flight, Freeze, Fawn —, die Polyvagal-Theorie und ' +
+          'vier Reaktionstypen Fight, Flight, Freeze und Fawn, die Polyvagal-Theorie und ' +
           'den Trauma-Response-Zyklus. Dazu Shadowwork zum Mitmachen und am Ende ' +
           'Anlaufstellen. Der Satz, auf den alles hinausläuft: Jede dieser Strategien hat ' +
           'einmal funktioniert. Sie war nie ein Charakterfehler.',
@@ -144,12 +143,12 @@ export const projects = [
           '2025 im Master noch einmal angefasst, zu dritt mit Cara Brüggendieck und Laura ' +
           'Zahn. Daraus wurde ein anderer Entwurf: nicht mehr ein Video im Raum, sondern ein ' +
           'Weg durch fünf Phasen. Drei Minuten absolute Dunkelheit mit Theta-Wellen, dann ' +
-          'fünfzehn Minuten auf drei Flächen — Shadow, Pain, Ignite, Break, Light. Danach ' +
+          'fünfzehn Minuten auf drei Flächen: Shadow, Pain, Ignite, Break, Light. Danach ' +
           'eine einzige Minute Stille, in der man den eigenen Herzschlag hört; ohne diese ' +
           'Pause keine Katharsis. Dann 10.000 Lux, fast schmerzhaft hell, und Glaskabinen ' +
           'mit offenem Mikrofon: Wer will, erzählt anonym, wer nicht will, hört zu. Am Ende ' +
-          'gibt es die Magazine mit auf den Weg. Vorgearbeitet wurde viel; die Umsetzung ' +
-          'musste aus Zeitgründen warten.',
+          'gibt es die Magazine mit auf den Weg. Vorbereitet haben wir viel, aber für die ' +
+          'Umsetzung fehlte im Semester die Zeit.',
         files: ['pitch-version-1'],
         layout: 'track',
         aufbau: 'rreth-pitch',
@@ -167,7 +166,7 @@ export const projects = [
         text:
           'Die Instagram-Kampagne läuft im Vorfeld: kurze Videos, selbst aufgenommen und mit ' +
           'KI weiterbearbeitet, Captions in der ersten Person. Jeder Post trägt den Namen ' +
-          'eines Musters statt eines Titels — Suppressing, Self Sabotage, Self Destruction. ' +
+          'eines Musters statt eines Titels: Suppressing, Self Sabotage, Self Destruction. ' +
           '2028 soll die Installation in der Halle 93 in Stuttgart stehen.',
         files: ['rreth-kampagne'],
         layout: 'track',
@@ -180,8 +179,9 @@ export const projects = [
     subtitle: 'Ein Begegnungsautomat für den öffentlichen Raum',
     cover: 'header',
     description:
-      '„In Lak’ech" ist ein Gruß der Maya: Ich bin ein anderes Du. Eine Intervention im ' +
-      'öffentlichen Raum.',
+      'Ein Automat für zwei Fremde: Weiter geht es nur, wenn beide gleichzeitig drücken. Am ' +
+      'Ende löst eine Kamera aus, und ein Bondrucker gibt die Begegnung auf einem Kassenbon ' +
+      'aus. Der Name ist ein Gruß der Maya und heißt: Ich bin ein anderes Du.',
     year: '2026',
     kontext: 'Masterprojekt, angeleitet von Prof. Gregor Kuschmirz',
     role: 'Konzept, Gestaltung, Programmierung, Verkabelung, Testing',
@@ -193,55 +193,48 @@ export const projects = [
     pull: 'Ich werde an dir zu mir.',
     chapters: [
       {
-        title: 'IDEENFINDUNG',
+        title: 'Ideenfindung',
         text:
           'Das Modul „Interaktionsdesign" stellte uns vor die Herausforderung, fremde ' +
-          'Personen im öffentlichen Raum unaufgefordert zur Interaktion zu bewegen. Begonnen ' +
-          'habe ich damit, verschiedene Kinderspiele aufzuzeichnen, die vielen Menschen aus ' +
-          'ihrer Kindheit bekannt sein dürften. Dann bin ich in meiner Stadt spazieren ' +
-          'gegangen, um gute Locations für erste Testings zu finden. Durch die Testings wurde ' +
-          'mir klar, dass einfache Mittel wie Papier oder Kreide auf Asphalt wenig ' +
-          'Aufmerksamkeit auf sich ziehen. Weiterhin habe ich jedoch erkannt, dass Menschen ' +
-          'vor allem durch offene Fragen gut in ein Gespräch kommen. Die Idee war nun, auf ' +
-          'einer Treppe von jeweils einem Ende zu beginnen und auf dem Weg zum Mittelpunkt ' +
-          'mit Fragen konfrontiert zu werden. Die Fragen waren jedoch sehr persönlich ' +
-          'gestellt, und niemand hat sich bereiterklärt, das Testing durchzuführen. Daraus ' +
-          'bin ich zu der Einsicht gelangt, dass der Einstieg einfacher werden muss. Mein ' +
-          'Ziel mit dem Projekt ist es, aufzuzeigen, dass jeder Mensch auch eine ' +
-          'Repräsentation seines Gegenübers ist. So habe ich mich des Maya-Grußes ' +
-          '„In Lak’ech" bedient, mit dem ich mich auch in der Vergangenheit schon gerne ' +
-          'auseinandergesetzt habe. Zeigen wollte ich, wie misstrauisch wir einer fremden ' +
-          'Person auf den ersten Blick gegenüberstehen — und wie dieses Misstrauen dafür ' +
-          'sorgt, dass wir uns vielleicht nicht ganz fair verhalten und dieses Verhalten ' +
-          'dann zurückgespiegelt wird.',
+          'Personen im öffentlichen Raum ungefragt zur Interaktion zu bewegen. Ich habe ' +
+          'zuerst Kinderspiele aufgeschrieben, die viele noch aus ihrer Kindheit kennen, und ' +
+          'bin durch meine Stadt gelaufen, um Orte für erste Tests zu finden. Papier und ' +
+          'Kreide auf Asphalt hat kaum jemand beachtet. Mit offenen Fragen kamen die Leute ' +
+          'dagegen gut ins Gespräch. Also habe ich es auf einer Treppe versucht: Zwei ' +
+          'Personen starten an den beiden Enden und bekommen auf dem Weg zur Mitte Fragen ' +
+          'gestellt. Die Fragen waren aber zu persönlich, und niemand wollte mitmachen. Der ' +
+          'Einstieg musste leichter werden. Hinter dem Projekt steht ein Gedanke, der mich ' +
+          'schon länger beschäftigt: Jeder Mensch ist auch ein Spiegel seines Gegenübers. ' +
+          'Der Maya-Gruß „In Lak’ech" sagt genau das, deshalb trägt der Automat seinen ' +
+          'Namen. Ich wollte zeigen, wie misstrauisch wir Fremden auf den ersten Blick ' +
+          'begegnen, und dass wir uns deshalb oft nicht ganz fair verhalten. Das Gegenüber ' +
+          'spiegelt dieses Verhalten dann zurück.',
         files: ['spielidee', 'test'],
         layout: 'track',
       },
       {
-        title: 'eingrenzung',
+        title: 'Eingrenzung',
         text:
-          'Als ich zufrieden mit der Idee und dem Thema war, habe ich begonnen, an einer ' +
-          'User Journey zu arbeiten. Ich wollte gerne etwas technisch Interaktives und kam ' +
-          'schnell auf einen Raspberry Pi. Prof. Kuschmirz hat mir ein ' +
-          'Kameramodul ausgeliehen, welches ich direkt an den Raspberry einbetten konnte. Ich ' +
-          'wollte unbedingt einen Bondrucker verwenden, um den Moment, der entstehen soll, ' +
-          'einzufangen. Ich habe mich für Thermopapier in erster Linie auf Grund der Kosten ' +
-          'entschieden. Der Look hat mir aber auch gut gefallen, und dass die Bons mit der ' +
-          'Zeit ausbleichen, spielt der Symbolik der Vergangenheit in die Karten.',
+          'Als Idee und Thema standen, habe ich an der User Journey gearbeitet. Ich wollte ' +
+          'etwas technisch Interaktives bauen und kam schnell auf einen Raspberry Pi. Prof. ' +
+          'Kuschmirz hat mir ein Kameramodul geliehen, das sich direkt an den Raspberry ' +
+          'anschließen ließ. Ein Bondrucker sollte den Moment der Begegnung festhalten. ' +
+          'Thermopapier habe ich zuerst wegen der Kosten gewählt. Dann gefiel mir der Look, ' +
+          'und weil die Bons mit der Zeit ausbleichen, erzählen sie selbst etwas über ' +
+          'Vergangenheit.',
         files: ['wireframe'],
         layout: 'track',
       },
       {
-        title: 'Das videospiel',
+        title: 'Das Videospiel',
         text:
-          'Das eigentliche Herzstück der Installation ist das Videospiel, welches abgespielt ' +
-          'wird, bevor es zum Moment der Aufnahme übergeht. Die Idee ist entstanden durch ' +
-          'eine eigene Collage des Buches „Feuerwaffen" des Ariel Verlages, eine ' +
-          'Dokumentation verschiedener Kampfwaffen. Die Charaktere habe ich dem Buch ' +
-          'entnommen und an Julien Trübiger übergeben, der sie im 8-Bit-Stil animiert hat. ' +
-          'Daraufhin habe ich den technischen Aufbau des Automaten gezeichnet und mir die ' +
-          'einzelnen Teile besorgt. Das Spiel ist bisher noch in einer Prototypphase und ' +
-          'soll bis Sommer 2027 nochmal überarbeitet werden.',
+          'Das Herzstück der Installation ist das Videospiel, das läuft, bevor die Kamera ' +
+          'auslöst. Die Idee kam aus einer Collage, die ich aus dem Buch „Feuerwaffen" vom ' +
+          'Ariel Verlag gemacht habe, einer Dokumentation verschiedener Kampfwaffen. Die ' +
+          'Figuren habe ich dem Buch entnommen, und Julien Trübiger hat sie im 8-Bit-Stil ' +
+          'animiert. Danach habe ich den technischen Aufbau des Automaten gezeichnet und die ' +
+          'Teile besorgt. Das Spiel ist noch ein Prototyp und soll bis Sommer 2027 ' +
+          'überarbeitet werden.',
         files: ['collage', 'animation'],
         layout: 'track',
       },
@@ -250,7 +243,7 @@ export const projects = [
         text:
           'Zwei Arcade-Knöpfe, ein Raspberry Pi, ein Display und ein Bondrucker. Jeder Knopf gehört zu ' +
           'einer Figur und leuchtet nur, wenn sie spricht. Am Ende löst die Kamera aus und der ' +
-          'Bon-Drucker gibt die Begegnung durchnummeriert aus.',
+          'Bondrucker gibt die Begegnung durchnummeriert aus.',
         files: [],
         aufbau: 'in-lakech',
       },
@@ -259,7 +252,7 @@ export const projects = [
         text:
           'Die beiden Figuren heißen Taiyo und Tsuki, Sonne und Mond. Sie streiten sich im ' +
           'Pokémon-Stil durch ein Duell, bis die Frage steht: to die or to live together? Am ' +
-          'Ende der Vertrauenstest — „Kann ich dir vertrauen?", „Das hat weh getan", „Ich hab ' +
+          'Ende kommt der Vertrauenstest: „Kann ich dir vertrauen?", „Das hat weh getan", „Ich hab ' +
           'dich trotzdem lieb." Weiter geht es nur, wenn beide gleichzeitig drücken.',
         files: ['in-benutzung'],
         layout: 'wide',
@@ -267,15 +260,14 @@ export const projects = [
       },
       {
         title: 'Kassenzettel',
-        text:
-          'Ein paar dokumentierte Begegnungen.',
+        text: 'Ein paar Bons von echten Begegnungen am Automaten.',
         files: ['begegnung'],
         layout: 'track',
       },
       {
         title: 'Zukunftsausblick',
         text:
-          'Im Sommer 2027 soll der Automat in der Innenstadt von Regensburg stehen — dort, wo die ' +
+          'Im Sommer 2027 soll der Automat in der Innenstadt von Regensburg stehen, dort, wo die ' +
           'Leute ohnehin aneinander vorbeigehen.',
         files: [],
         textOnly: true,
@@ -288,8 +280,10 @@ export const projects = [
     subtitle: 'Interaktive Videoinstallation',
     cover: 'header',
     description:
-      'Eine interaktive Videoinstallation über Identität, Erinnerung und den Widerstand gegen das ' +
-      'Vergessen.',
+      'Wer vor die Kamera tritt, sieht sich in zwei Ebenen zerlegt: hinten eine weiche ' +
+      'Traumwelt, vorne harte, kantige Glitches. Je weiter man aus der Mitte geht, desto ' +
+      'stärker kippt das Verhältnis. Eine Videoinstallation über Heimat, wenn man ' +
+      'ursprünglich aus einem anderen Land kommt.',
     year: '2026',
     role: 'Konzept, Gestaltung',
     kontext: 'Städtische Galerie Villingen-Schwenningen, März–April 2026',
@@ -303,20 +297,17 @@ export const projects = [
     prototyp: { art: 'nostalgia', titel: 'Selbst ins Bild treten' },
     chapters: [
       {
-        title: 'IDEENFINDUNG',
+        title: 'Ideenfindung',
         text:
-          'Die Hochschule Furtwangen hat in Kooperation mit der Städtischen Galerie im Rahmen ' +
-          'der Ausstellung „LIMINALITÄT" einen Tag lang studentische Projekte präsentiert. ' +
-          'Hierfür haben Julia, Cara und ich uns zu einer Gruppe zusammengeschlossen und ' +
-          'gemeinsam den Begriff der Liminalität diskutiert. Schnell sind wir dabei auf das ' +
-          'Thema Heimat gekommen, da Julia und ich ursprünglich aus anderen Ländern stammen. ' +
-          'Zunächst haben wir die verschiedenen Facetten dieser Liminalität in unterschiedliche ' +
-          'Stränge unterteilt und daraus schließlich ein erstes Konzept entwickelt. Auf den ' +
-          'Namen bin ich ursprünglich bei Likana Cana gestoßen. Er ist mir besonders im ' +
-          'Gedächtnis geblieben und passte inhaltlich sehr gut zu unserem Thema, weshalb wir uns ' +
-          'entschieden haben, ihn zu übernehmen. Nach längeren Gesprächen haben wir uns ' +
-          'schließlich darauf geeinigt, die Dissonanz zwischen Selbstaufopferung und ' +
-          'Selbstbestimmung anhand von Erinnerung und Handlung zu beleuchten.',
+          'Die Hochschule Furtwangen hat zusammen mit der Städtischen Galerie in der ' +
+          'Ausstellung „LIMINALITÄT" einen Tag lang studentische Projekte gezeigt. Julia, Cara ' +
+          'und ich haben uns dafür zusammengetan und über den Begriff Liminalität gesprochen. ' +
+          'Julia und ich kommen ursprünglich aus anderen Ländern, deshalb landeten wir schnell ' +
+          'beim Thema Heimat. Wir haben die Facetten in einzelne Stränge zerlegt und daraus ' +
+          'ein erstes Konzept gebaut. Den Titel habe ich bei Likana Cana gefunden. Er ist mir ' +
+          'im Kopf geblieben und passte zum Thema, also haben wir ihn übernommen. Nach langen ' +
+          'Gesprächen stand fest, worum es gehen soll: um die Dissonanz zwischen ' +
+          'Selbstaufopferung und Selbstbestimmung, erzählt über Erinnerung und Handlung.',
         files: [],
         textOnly: true,
       },
@@ -326,26 +317,25 @@ export const projects = [
           'Eine Kamera erfasst die Position im Raum. TouchDesigner spaltet das Bild in zwei ' +
           'Ebenen und legt jeweils verschiedene Filter auf die Mattes. Je weiter man sich ' +
           'aus der Mitte bewegt, desto stärker verschiebt sich das Verhältnis zwischen ' +
-          'Vorder- und Hintergrundebene. Zudem wurde über Einbindung von Googles Media Pipe ' +
-          'eine Funktion erstellt, die Verdecktes über eine Handbewegung erkenntlich macht.',
+          'Vorder- und Hintergrundebene. Über Googles MediaPipe haben wir außerdem eine ' +
+          'Handerkennung eingebaut: Mit einer Handbewegung wird Verdecktes sichtbar.',
         files: [],
         aufbau: 'nostalgia',
       },
       {
         title: 'Die Steuerung',
         text:
-          'Zwei Tafeln erklären die Bedienung und Bedeutung. Die Hintergrundebene besteht ' +
-          'aus fließenden, geschwungenen Störeffekten und wird durch eine Traumwelt ' +
-          'symbolisiert. Schön, aber ungreifbar. Die Vordergrundebene aus kantigen, harten ' +
-          'Glitches und stellt die Kollision mit der Realität dar. Die andere Tafel zeigt ' +
-          'die Hände. Eine Bewegung nach links lässt Text Wort für Wort sichtbar werden. ' +
-          'Eine nach rechts zieht ihn zurück ins Dunkel.',
+          'Zwei Tafeln erklären Bedienung und Bedeutung. Die erste beschreibt die Ebenen: ' +
+          'Hinten liegen fließende, geschwungene Störeffekte, eine Traumwelt, schön, aber ' +
+          'nicht zu greifen. Vorne liegen kantige, harte Glitches, der Zusammenstoß mit der ' +
+          'Realität. Die zweite Tafel zeigt die Hände. Eine Bewegung nach links lässt einen ' +
+          'Text Wort für Wort erscheinen, eine nach rechts zieht ihn zurück ins Dunkel.',
         files: ['final'],
         layout: 'grid',
       },
       {
         title: 'Die Installation',
-        text: 'Ein kleines Video zur Anwendung der Installation.',
+        text: 'Ein kurzes Video zeigt die Installation in Benutzung.',
         files: [],
         embed: 'https://youtu.be/RwLj7i3BUq4',
       },
@@ -357,9 +347,9 @@ export const projects = [
     subtitle: 'Audiovisuelle Rauminstallation',
     cover: 'header',
     description:
-      'Der Shepard-Ton ist eine Hörtäuschung: eine Tonhöhe, die endlos zu steigen scheint, ' +
-      'ohne je anzukommen. Multi Shepard bringt ihn in einen Vorlesungssaal. Der Ton läuft ' +
-      'bereits, bevor jemand da ist — der Weg nach unten ist das Erlebnis.',
+      'Der Shepard-Ton ist eine Hörtäuschung: Die Tonhöhe scheint endlos zu steigen und ' +
+      'kommt nie an. Multi Shepard baut ihn in einen Hörsaal. Der Ton läuft schon, bevor ' +
+      'jemand hereinkommt, und wer den Weg nach unten geht, verändert ihn mit jedem Schritt.',
     year: 'Januar 2026',
     role: 'Konzept, Raumgestaltung, Sound',
     kontext: 'Hochschule Furtwangen, betreut von Prof. Norbert Schnell und Peter Kirschenbauer',
@@ -374,43 +364,40 @@ export const projects = [
       {
         title: 'Ideenfindung',
         text:
-          'Die Aufgabe bestand darin, eine Mensch-Computer-Interaktion zu gestalten. Dabei ' +
-          'wollten wir eine Dissonanz zwischen Wahrnehmung und Realität erzeugen. Cara kam ' +
-          'schließlich auf die Idee, mithilfe des Shepard-Tons eine akustische ' +
-          'Wahrnehmungsstörung hervorzurufen. Daraufhin überlegten wir, wie wir diesen Ton ' +
-          'räumlich inszenieren könnten. Als Inspiration dienten uns verschiedene Actionfilme. ' +
-          'Dabei stießen wir auf die sogenannte „Laser-Szene" aus Ocean’s Twelve, an deren ' +
-          'visueller Ästhetik wir uns orientierten. Auf dieser Grundlage gestalteten wir einen ' +
-          'Hörsaal um und verwandelten ihn in eine immersive Installation.',
+          'Die Aufgabe war, eine Mensch-Computer-Interaktion zu gestalten. Wir wollten, dass ' +
+          'Wahrnehmung und Realität auseinanderlaufen. Cara kam auf den Shepard-Ton, weil er ' +
+          'das Gehör täuscht. Offen blieb, wie man einen Ton räumlich inszeniert. Wir haben ' +
+          'Actionfilme durchgesehen und sind bei der „Laser-Szene" aus Ocean’s Twelve hängen ' +
+          'geblieben. An ihrer Ästhetik haben wir uns orientiert und einen Hörsaal zur ' +
+          'begehbaren Installation umgebaut.',
         files: [],
         textOnly: true,
       },
       {
         title: 'Technischer Aufbau',
         text:
-          'Geplant war eine Installation mit Positionstracking. Auf Rat von Prof. Norbert ' +
-          'Schnell haben wir radikal vereinfacht und uns auf drei Parameter beschränkt: ' +
-          'Geschwindigkeit, Richtung, Lautstärke. Weniger ging nicht, mehr brauchte es nicht.',
+          'Geplant war eine Installation mit Positionstracking. Prof. Norbert Schnell hat uns ' +
+          'geraten, stark zu vereinfachen, also blieben drei Parameter: Geschwindigkeit, ' +
+          'Richtung und Lautstärke.',
         files: [],
         aufbau: 'shepard-tone',
       },
       {
         title: 'Elf Oszillatoren',
         text:
-          'Elf Oszillatoren decken 20 Hz bis 20.480 Hz in Oktaven ab, eine Hüllkurve macht ' +
-          'die Ränder unhörbar — deshalb hört niemand, wann ein Ton verschwindet und am ' +
-          'anderen Ende wieder auftaucht. Dazu eine projizierte optische Illusion als ' +
-          'visuelles Gegenstück.',
+          'Elf Oszillatoren decken 20 Hz bis 20.480 Hz in Oktaven ab, und eine Hüllkurve macht ' +
+          'die Ränder unhörbar. Deshalb merkt man nicht, wann ein Ton oben verschwindet und ' +
+          'unten wieder auftaucht. Für die Augen gibt es eine projizierte optische Täuschung.',
         files: [],
         textOnly: true,
       },
       {
         title: 'Der Weg nach unten',
         text:
-          'Der Grundriss entscheidet: Nur ein Weg führt links durch den Vorlesungssaal, alles ' +
-          'andere versperren die Sitzreihen. Jeder geht dieselbe Strecke. Stehenbleiben und ' +
-          'zuschauen geht nicht — der Weg durch den Raum ist die Arbeit. Oben lässt sich der ' +
-          'Saal durchlaufen, mit demselben Klang.',
+          'Nur ein Weg führt links durch den Hörsaal, alles andere versperren die Sitzreihen. ' +
+          'Jeder geht also dieselbe Strecke, und wer den Ton hören will, muss sie gehen. Von ' +
+          'außen zuschauen ist nicht vorgesehen. Oben auf der Seite lässt sich der Saal mit ' +
+          'demselben Klang durchlaufen.',
         files: [],
         textOnly: true,
       },
@@ -422,11 +409,11 @@ export const projects = [
     subtitle: 'Table for two',
     cover: 'header',
     description:
-      'Zwei Fremde setzen sich an einen gedeckten Tisch und lernen sich über ein inszeniertes ' +
-      'Dinner kennen.',
+      'Zwei Fremde setzen sich an einen gedeckten Tisch mitten in der Stadt. Auf dem ' +
+      'Silbertablett kommt ein Gipsballon, und den müssen sie gemeinsam aufbrechen.',
     year: '2026',
     role: 'Konzept, Inszenierung, Gestaltung, Umsetzung',
-    kontext: 'Performance im öffentlichen Raum — Stuttgart, Sommer 2027',
+    kontext: 'Performance im öffentlichen Raum, Stuttgart, geplant für Sommer 2027',
     tools: ['Raspberry Pi', 'InDesign', 'Photoshop', 'After Effects'],
     tags: ['Performance', 'Öffentlicher Raum', 'Partizipation', 'Editorial'],
     pull: 'Der Mensch wird am Du zum Ich.',
@@ -435,12 +422,12 @@ export const projects = [
         title: 'Table for two',
         text:
           'Kama Muta ist ein Begriff aus dem Sanskrit und bedeutet so viel wie „von Liebe ' +
-          'bewegt". Er beschreibt jenes plötzliche Gefühl, das entsteht, wenn Nähe unerwartet ' +
-          'spürbar wird. Mitten im öffentlichen Raum befindet sich ein gedeckter Tisch. Wer sich ' +
+          'bewegt" und meint das Gefühl, wenn einem Nähe plötzlich unter die Haut geht. Mitten ' +
+          'im öffentlichen Raum steht ein gedeckter Tisch. Wer sich ' +
           'setzt, begegnet einer fremden Person, die unabhängig davon ebenfalls Platz genommen ' +
-          'hat. Ein Kellner serviert und schweigt. Im Hintergrund positioniert sich ein Security ' +
-          'Guard, begleitet von einer eigens komponierten Soundkulisse. Die auf dem Tisch ' +
-          'liegende Karte gibt eine erste Anweisung: „please feel welcome. I cannot hear you. ' +
+          'hat. Ein Kellner serviert und schweigt. Im Hintergrund steht ein Security Guard, ' +
+          'dazu läuft eine eigens komponierte Soundkulisse. Die Karte auf dem Tisch gibt die ' +
+          'erste Anweisung: „please feel welcome. I cannot hear you. ' +
           'you are being watched. act accordingly."',
         files: [],
         textOnly: true,
@@ -448,8 +435,8 @@ export const projects = [
       {
         title: 'Der Ablauf',
         text:
-          'Dreißig Minuten in sieben Schritten. Der Host greift nie ein — er deckt, wartet, ' +
-          'serviert, tritt zurück. Serviert wird ein Gipsballon auf einem Silbertablett, ohne ' +
+          'Dreißig Minuten in sieben Schritten. Der Host greift nie ein. Er deckt, wartet, ' +
+          'serviert und tritt zurück. Serviert wird ein Gipsballon auf einem Silbertablett, ohne ' +
           'ein Wort dazu. Nach dem Prinzip einer Piñata müssen die beiden ihn gemeinsam ' +
           'aufbrechen; heraus fallen zwei Zines. Darin stehen die Fragen, die sie sich ' +
           'gegenseitig stellen.',
@@ -470,7 +457,7 @@ export const projects = [
         title: 'Der Fragenkatalog',
         text:
           'Grundlage ist der bekannte Katalog, mit dem sich zwei Menschen in 36 Fragen ' +
-          'näherkommen — auseinandergenommen und auf drei Gänge verteilt. Erst das Leichte, ' +
+          'näherkommen, auseinandergenommen und auf drei Gänge verteilt. Erst das Leichte, ' +
           'dann das, was man sonst nicht erzählt. Die Regeln stehen auf dem Zine selbst, ' +
           'damit kein Erklärer daneben stehen muss. Das Design wird noch überarbeitet.',
         files: ['fragenkatalog'],
@@ -481,10 +468,10 @@ export const projects = [
         text:
           'Dasselbe Setup an zwei verschiedenen Orten, um zu sehen, was der Ort ändert: ' +
           'Regensburg und der Pavillon am Schlossplatz in Stuttgart. Zum ' +
-          'Vergleich lag Marina Abramović’ „The Artist Is Present" auf dem Tisch — nur ' +
-          'Präsenz, offen, Scheitern erlaubt. Hier ist es das Gegenteil: dreißig gerahmte ' +
-          'Minuten, drei Gänge, Wärme und ein Geschenk. Nicht „ich halte mich im Anderen ' +
-          'aus", sondern „ich werde am Du zum Ich".',
+          'Vergleich lag Marina Abramović’ „The Artist Is Present" auf dem Tisch: reine ' +
+          'Präsenz, offen, Scheitern erlaubt. Kama Muta dreht das um, mit dreißig festen ' +
+          'Minuten, drei Gängen, Wärme und einem Geschenk. Bei Abramović hält man den anderen ' +
+          'aus. Hier soll man am Du zum Ich werden.',
         files: [],
         textOnly: true,
       },
@@ -496,12 +483,13 @@ export const projects = [
     subtitle: 'Multimodale Visualisierung emotionaler Zustände',
     cover: 'header',
     description:
-      'Eine Anwendung, die während einer Therapiesitzung Mimik, Stimme und Puls mitliest und ' +
-      'daraus einen Verlauf zeichnet, als Gesprächsgrundlage, nicht zur Diagnose.',
+      'Viele Klient:innen finden in der Therapie keine Worte für ihr Befinden. Inner Flow ' +
+      'liest während der Sitzung Mimik, Stimme und Puls mit und zeichnet daraus einen ' +
+      'Verlauf. Therapeut:innen sollen darüber ins Gespräch kommen, eine Diagnose stellt ' +
+      'das System nicht.',
     year: '2026',
     role: 'Experteninterviews, Video- und Audioanalyse, Prototyp, Evaluation',
-    kontext:
-      'Master Design Interaktiver Medien, angeleitet von Prof. Dr.-Ing. Thomas Schlegel',
+    kontext: 'Master Design Interaktiver Medien, angeleitet von Prof. Dr.-Ing. Thomas Schlegel',
     client: 'Rosa Stark, Johannes Merschroth und Marla Speth',
     tools: [
       'Python',
@@ -516,21 +504,21 @@ export const projects = [
       'InDesign',
     ],
     tags: ['Interaktionsdesign', 'UX-Research', 'Prototyp', 'Datenvisualisierung'],
-    pull: 'Emotionstracker',
+    pull: 'Ein technisches Werkzeug darf den Vertrauensaufbau nicht stören.',
     prototyp: { art: 'innerflow', titel: 'Selbst messen lassen' },
     chapters: [
       {
-        title: 'THESE',
+        title: 'These',
         text:
           'Viele Klient:innen erinnern Erlebtes ungenau, finden keine Worte für ihr Befinden oder ' +
-          'passen ihr Verhalten an. Aus Scham oder aus Angst vor Bewertung. Unter dieser Bedingung ' +
-          'formte unsere Frage: Wie kann eine multimodale Visualisierung emotionaler Zustände ' +
+          'passen ihr Verhalten an, aus Scham oder aus Angst vor Bewertung. Daraus entstand ' +
+          'unsere Frage: Wie kann eine multimodale Visualisierung emotionaler Zustände ' +
           'Therapeut:innen helfen, Reaktionen besser zu erfassen und einzuordnen?',
         files: [],
         textOnly: true,
       },
       {
-        title: 'INTERVIEWS',
+        title: 'Interviews',
         text:
           'Ich habe drei angehende Psycholog:innen interviewt. Ihre Antworten haben das Projekt ' +
           'gedreht. Von konkreten Emotionslabels hielten sie wenig. Emotionen ließen sich ' +
@@ -543,10 +531,11 @@ export const projects = [
         title: 'Technischer Aufbau',
         text:
           'Drei Eingänge. Alle lokal: Die Kamera liest über OpenCV und DeepFace die Mimik, das ' +
-          'Mikrofon über librosa die Stimme — Lautstärke, Tonhöhe, Sprechtempo, Pausen —, ein Wearable ' +
+          'Mikrofon über librosa die Stimme (Lautstärke, Tonhöhe, Sprechtempo, Pausen), ein Wearable ' +
           'den Puls. Jede Messung landet auf den drei Achsen des PAD-Modells (Valenz, Arousal, ' +
           'Dominanz) und mit Zeitstempel in einer SQLite-Datenbank, aus der das Dashboard sie liest. ' +
-          'Keine Cloud, keine Rohbilder — nur abstrahierte Werte. Den Puls mussten wir simulieren: An ' +
+          'Gespeichert werden nur abstrahierte Werte, keine Rohbilder, und nichts geht in eine ' +
+          'Cloud. Den Puls mussten wir simulieren: An ' +
           'der Hochschule war kein Wearable aufzutreiben.',
         files: [],
         aufbau: 'interaktionsdesign',
@@ -567,8 +556,8 @@ export const projects = [
         text:
           'Zwei Probanden haben eine Therapiesitzung nachgeahmt. Einer als Klient mit Kamera und ' +
           'Mikrofon, einer als Therapeut. Aus den Messwerten wurde ein Dashboard gebaut und einer ' +
-          'angehenden Psychologin vorgelegt. Ihre Kritik traf den Kern: Grün, Gelb und Rot liest man ' +
-          'als Ampel — und damit werden Gefühle ungewollt richtig oder falsch. Und weil nirgends eine ' +
+          'angehenden Psychologin vorgelegt. Ihre wichtigste Kritik: Grün, Gelb und Rot liest man ' +
+          'als Ampel, und damit werden Gefühle ungewollt richtig oder falsch. Und weil nirgends eine ' +
           'Konfidenz stand, wirkten die Werte eindeutiger, als sie sind.',
         files: [],
         textOnly: true,
@@ -577,11 +566,10 @@ export const projects = [
         title: 'Zukunftsausblick',
         text:
           'Die Farbcodierung müsste raus aus der Bewertung, die Unsicherheit sichtbar ' +
-          'werden — Konfidenzbereiche je Modalität, erklärende Texte, Notizen mit ' +
+          'werden: Konfidenzbereiche je Modalität, erklärende Texte, Notizen mit ' +
           'Zeitstempel für den Kontext. Technisch fehlen definierte ' +
           'Synchronisationsfenster, die Audioanalyse hängt drei bis fünf Sekunden hinterher, ' +
-          'und der simulierte Puls müsste einem echten Sensor weichen. Was bleibt, ist die ' +
-          'Haltung: Das System liefert Gesprächsanlässe, keine Diagnosen.',
+          'und der simulierte Puls müsste einem echten Sensor weichen.',
         files: [],
         textOnly: true,
       },
@@ -604,7 +592,7 @@ export const projects = [
     tools: ['React', 'Flask', 'Raspberry Pi', 'ReportLab', 'InDesign'],
     tags: ['Interaktion', 'Zine', 'Prototyp', 'Generative Gestaltung'],
     prototyp: { art: 'zodizine', titel: 'Der Automat im Browser', label: 'Automat ausprobieren' },
-    pull: 'Zinedrucker',
+    pull: 'Aus einem Geburtsdatum wird ein Heft.',
     chapters: [
       {
         title: 'Technischer Aufbau',
@@ -619,11 +607,11 @@ export const projects = [
       {
         title: 'Das warme Papier',
         text:
-          'Für die Inszenierung haben wir uns an Wahrsagersalons bedient: Tücher verdecken ' +
+          'Für die Inszenierung haben wir uns an Wahrsagersalons orientiert: Tücher verdecken ' +
           'die Umgebung, der nüchterne Automat wird zum rituellen Ort. Die Berührung des ' +
           'Touchscreens, das Warten, während die Mechanik arbeitet, die Übergabe des noch ' +
-          'warmen Papiers. Die Faltung macht den Nutzer zum Mitproduzenten — jedes Zine ist ' +
-          'ein Unikat in einer Serie von Unikaten. Oben auf dieser Seite lässt sich der ' +
+          'warmen Papiers. Falten muss man selbst, und jedes Zine ist ein Unikat. Oben auf ' +
+          'dieser Seite lässt sich der ' +
           'Automat bedienen.',
         files: [],
         embed: 'https://youtu.be/Ivilxs3Gcxg',

@@ -24,7 +24,7 @@ export const category = {
   vorgehen: [
     {
       title: 'Idee und Recherche',
-      text: 'Worum geht es wirklich? Ich sammle Bilder, Musik und Referenzen, bis die Stimmung des Films klar ist.',
+      text: 'Ich sammle Bilder, Musik und Referenzen, bis klar ist, wie sich der Film anfühlen soll.',
     },
     {
       title: 'Storyboard',
@@ -167,7 +167,8 @@ export const projects = [
     title: 'Huginn',
     subtitle: 'Zwei Werbefilme für Bar und Frühstück',
     cover: 'header',
-    description: 'Für die Vermarktung sind zwei Filmkonzepte entstanden und ein Magazin.',
+    description:
+      'Für Huginn Lounge & Arts habe ich zwei Werbefilme konzipiert, einen für die Bar und einen fürs Frühstück.',
     year: '2025', // TODO
     role: 'Konzept, Storyboard, Kamera',
     auftrag: 'Huginn Lounge & Arts',
@@ -181,8 +182,7 @@ export const projects = [
           'Das Konzept kam von Guy Buffet und seiner Serie „The Perfect Martini“: gemalte ' +
           'Szenen, in denen das Glas die Hauptrolle spielt. Zwölf Bilder aus den Phasen ' +
           'Preparation, Shaking und Finishing wurden Bild für Bild in Bewegung übersetzt, dazu die ' +
-          'Kameraeinstellungen für beide Fassungen: Slow Shutter und normal. So sieht das ' +
-          'Ergebnis aus.',
+          'Kameraeinstellungen für beide Fassungen: Slow Shutter und normal.',
         files: ['guy-buffet'],
         layout: 'wide',
         embed: 'https://youtube.com/shorts/bi1_YXsKkaI',

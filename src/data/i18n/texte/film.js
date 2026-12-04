@@ -10,11 +10,11 @@ export const film = {
     kategorie: {
       title: 'Film',
       kurz: 'Short film, music video, animation and brand film.',
-      lead: 'Short films, music videos, animation and brand films — from storyboard to edit.',
+      lead: 'Short films, music videos, commercials, trailers and animation. I often draw the storyboard first and cut the film myself at the end.',
       schritte: [
         {
           title: 'Idea and research',
-          text: 'What is it really about? I collect images, music and references until the mood of the film is clear.',
+          text: 'I collect images, music and references until it is clear how the film should feel.',
         },
         {
           title: 'Storyboard',
@@ -22,7 +22,7 @@ export const film = {
         },
         {
           title: 'Shoot',
-          text: 'Camera, light and direction — with room for whatever happens on set that nobody planned.',
+          text: 'Camera, light and direction. Whatever happens on set unplanned can stay if it helps the film.',
         },
         {
           title: 'Edit and sound',
@@ -32,43 +32,43 @@ export const film = {
     },
     projekte: {
       love: {
-        subtitle: 'LOVE — what love prompts us to do',
+        subtitle: 'Short film: what love prompts us to do',
         description:
-          'A short film about the many faces of love, cast openly through Instagram. Shot in ' +
-          'Frankfurt, February 2025. Conceived, filmed and edited together with Dardan Shala.',
-        role: 'Concept, direction, design, sound design',
+          'A short film about the many faces of love, cast openly through Instagram and ' +
+          'TikTok. Shot in Frankfurt, February 2025. Conceived, filmed and edited together ' +
+          'with Dardan Shala.',
+        role: 'Concept, direction, edit',
         pull: 'a story of perspective on love',
       },
       improtheater: {
-        subtitle: 'Staatstheater Tübingen',
+        subtitle: 'Trailer for an improv theatre show',
         description:
-          'An improvised theatre piece at the Staatstheater in Tübingen — filmed, edited and cut ' +
-          'into a trailer. For the camera, improvisation means: nobody knows where the scene is ' +
-          'going, there is no second take and no plan to hold on to. Shot together with Joscha ' +
-          'Reuther and Jan Bangert.',
+          'An improvised theatre show at the Landestheater Tübingen, filmed and cut into a ' +
+          'trailer. Nobody knows where a scene is going, and the camera gets no second take. ' +
+          'Shot together with Joscha Reuther and Jan Bangert.',
         role: 'Camera, edit',
+        pull: 'There is no second take.',
       },
       musikvideos: {
         title: 'Music videos',
-        subtitle: 'EREZA — a kishe guxu',
-        description:
-          'Ereza is a friend by now, someone I enjoy talking through music video ideas with, and ' +
-          'have worked closely with more than once — for the shoot of “A kishe guxu?”, among others.',
+        subtitle: 'Videos for Ereza and Jeriko',
+        description: 'For Ereza I direct, shoot and edit. On Jeriko’s video I did the VFX.',
+        pull: 'We talk ideas through long before a camera is in the room.',
         role: 'Direction, camera, edit',
       },
       huginn: {
-        subtitle: 'Room rental, website and brand film',
+        subtitle: 'Two commercials for bar and breakfast',
         description:
-          'Huginn is café, bar, event venue and co-working space in one building. The task was ' +
-          'to show that range without becoming arbitrary — the raven as the mark holds it all ' +
-          'together.',
-        role: 'Design, storyboard, photography',
-        pull: 'Sixteen frames that tell the film before the camera rolls.',
+          'For Huginn Lounge & Arts I developed two commercials, one for the bar and one for ' +
+          'breakfast.',
+        role: 'Concept, storyboard, camera',
+        pull: 'A bar on one floor, an event space on the next.',
       },
       'art-of-peace': {
         subtitle: 'Anime pilot about aikido',
         description:
-          'A pilot episode about aikido: conflict as something you dissolve rather than win.',
+          'A team project meant to revive interest in aikido. It produced a VR game and the ' +
+          'pilot episode of an anime series. My part was the storyboard and its animation.',
         role: 'Storyboard, animation',
         client: 'Team project at Furtwangen University',
         pull: 'Conflicts dissolve through harmony, not through force.',

@@ -216,7 +216,7 @@ export const ui = {
     'shepard.an': 'Ton an',
     'shepard.aus': 'Ton aus',
     'shepard.laeuft': 'Der Ton läuft',
-    'shepard.still': 'Still — Ton einschalten',
+    'shepard.still': 'Still. Ton einschalten',
     'shepard.keinton': 'Dieser Browser kann keinen Ton erzeugen',
     'shepard.tempo': 'Geschwindigkeit',
     'shepard.richtung': 'Richtung',
@@ -326,7 +326,7 @@ export const ui = {
     'spiel.laeuftimbrowser': 'Runs in the browser',
     'spiel.bereit': 'Ready',
     'spiel.laedt': 'Loading …',
-    'spiel.laeuft': 'Running — click into the frame to play',
+    'spiel.laeuft': 'Running. Click into the frame to play',
     'spiel.esc': 'Esc releases the mouse again',
     'spiel.keinbuild': 'No build',
     'spiel.steuerung': 'Controls',
@@ -335,25 +335,25 @@ export const ui = {
     'spiel.zumprojekt': '← Back to the project',
 
     'prototyp.inlakech':
-      'A machine for two strangers: only when both press at the same time does it go on — ' +
-      'best played by two people at one keyboard or phone. In the installation a camera and a ' +
+      'A machine for two strangers: it only goes on when both press at the same time. ' +
+      'Best played by two people at one keyboard or phone. In the installation a camera and a ' +
       'receipt printer fire at the end; in the browser it stays with the flash and a receipt ' +
       'on screen.',
     'prototyp.zodizine':
       'A date of birth turns into three signs: one from the Chinese lunar calendar, one from ' +
-      'the Indian rashi, one from the Celtic tree calendar. Out of them comes the zine — eight ' +
-      'pages on a single A4 sheet that gets folded. The matching {anleitung} is included. The ' +
+      'the Indian rashi, one from the Celtic tree calendar. Out of them comes the zine: eight ' +
+      'pages on a single A4 sheet that you fold yourself. The matching {anleitung} is included. The ' +
       'drawings on the pages are by Cara Brüggendieck.',
     'prototyp.zodizine.anleitung': 'folding guide from the project',
     'prototyp.shepard':
       'The lecture hall from above: the only way through on the left, the screen and the two ' +
-      'speakers at the front. The sound is the one from the installation — eleven oscillators ' +
-      'from 20 Hz to 20,480 Hz — and it hangs on the same three parameters: how fast you walk, ' +
+      'speakers at the front. The sound is the one from the installation, eleven oscillators ' +
+      'from 20 Hz to 20,480 Hz, and it depends on the same three parameters: how fast you walk, ' +
       'in which direction, and how close you get to the speakers.',
 
     'prototyp.nostalgia':
-      'A detection similar to the one in the gallery, only in the browser: whoever is in frame sees ' +
-      'both layers at once — and where you stand decides which of them carries. In the second ' +
+      'A detection similar to the one in the gallery, only in the browser: both layers lie on ' +
+      'one screen, and your distance decides how coarse the image gets. In the second ' +
       'window a sentence lies under fog; your hand wipes it clear, and the fog closes again. ' +
       'It is drawn with colours only, never with the camera image.',
 
@@ -386,7 +386,7 @@ export const ui = {
     'prototyp.innerflow':
       'The same two measurements as in the prototype, here in the browser: the camera reads ' +
       'the face, the microphone reads loudness, pitch and zero-crossing rate. V, A and D are ' +
-      'the axes of the PAD model — valence, arousal, dominance. It is a clue, not a finding: ' +
+      'the axes of the PAD model: valence, arousal, dominance. It is a clue, not a finding: ' +
       'what a measurement means is known only to the person in front of it.',
     'if.hinweis':
       'Camera and microphone only start after a click. Nothing is stored and nothing leaves ' +
@@ -415,7 +415,7 @@ export const ui = {
       'Best with a keyboard and mouse.',
     'botlnick.keinbuild': 'No build available',
     'botlnick.bereit': 'Ready',
-    'botlnick.laeuft': 'Running — click into the picture to play',
+    'botlnick.laeuft': 'Running. Click into the frame to play',
 
     'gram.rechts': 'Angular · 2023',
     'gram.start': 'Press to start.',
@@ -425,11 +425,11 @@ export const ui = {
     'gram.status.ende': 'End',
 
     'shepard.rechts': '11 oscillators · 20–20,480 Hz',
-    'shepard.plan': 'Floor plan of the lecture hall — walk with the arrow keys or your finger',
+    'shepard.plan': 'Floor plan of the lecture hall. Walk with the arrow keys or your finger',
     'shepard.an': 'Sound on',
     'shepard.aus': 'Sound off',
     'shepard.laeuft': 'The tone is running',
-    'shepard.still': 'Silent — switch the sound on',
+    'shepard.still': 'Silent. Switch the sound on',
     'shepard.keinton': 'This browser cannot produce sound',
     'shepard.tempo': 'Speed',
     'shepard.richtung': 'Direction',

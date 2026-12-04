@@ -69,7 +69,7 @@ export const projects = [
         text:
           'Ausgangspunkt war das alte Logo von Killes und Benz, eine Wortmarke mit Krone, die ' +
           'weder zum Immobilien- noch zum Handwerksbereich passte. Die Aufgabe lag dazwischen: ' +
-          'Zwei Bereiche brauchen ein gemeinsames Zeichen, damit man sie einem Haus zuordnet — ' +
+          'Zwei Bereiche brauchen ein gemeinsames Zeichen, damit man sie einem Haus zuordnet, ' +
           'und genug Eigenes, damit niemand den Handwerker anruft, wenn er die Verwaltung meint.',
         files: ['ursprungslogo'],
         layout: 'stack',
@@ -79,7 +79,7 @@ export const projects = [
         text:
           'Aus dem Dach wurde das gemeinsame Zeichen: ein Winkel, der sich für beide Bereiche ' +
           'wiederholt und sie farblich trennt: Grün für die Verwalterexperten, Gelb für die ' +
-          'Handwerkerexperten. Dieselbe Form, zwei Temperaturen.',
+          'Handwerkerexperten.',
         files: ['logo-kombiniert', 'anwendung'],
         layout: 'track',
       },
@@ -210,10 +210,10 @@ export const projects = [
       {
         title: 'Konzeptarbeit',
         text:
-          'Aufgeführt sind nur Ideen, die als Konzepte aus Zeitgründen zurückgelegt wurden. ' +
           'Die School of Design and Media brauchte eine Kampagne, die Studieninteressierte ' +
           'erreicht, ohne wie Hochschulwerbung auszusehen. Sobald eine Institution über sich ' +
-          'selbst spricht, hört die Zielgruppe weg.',
+          'selbst spricht, hört die Zielgruppe weg. Die beiden Ideen unten sind Konzepte, die ' +
+          'aus Zeitgründen zurückgelegt wurden.',
         files: [],
         textOnly: true,
       },
@@ -303,7 +303,8 @@ export const projects = [
     title: 'Step V',
     subtitle: 'Markenpräsentation für ein Studio',
     cover: 'header',
-    description: 'Step V ist ein Studio, das sich neu positioniert. Dafür ist eine Präsentation entstanden.',
+    description:
+      'Step V ist ein Studio, das sich neu positioniert. Dafür ist eine Präsentation entstanden.',
     year: '2025', // TODO
     role: 'Analyse, Außenkommunikation, Trendrecherche, Kundenakquise, Videoproduktion',
     auftrag: 'Step V Studio',

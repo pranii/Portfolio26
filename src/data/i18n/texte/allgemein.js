@@ -9,9 +9,11 @@
 export const allgemein = {
   en: {
     site: {
-      role: 'Film · Communication Design · Creative Technology · Game',
+      role: 'Creative Director · Creative Coding · Installations',
       intro:
-        'I design PRINT, DIGITAL and SPACE. What follows is a documentation of various projects.',
+        'Creative director focused on creative coding and installations. I build things you ' +
+        'walk into, operate or hold: a machine that only goes on when two strangers press at ' +
+        'once, or a booklet you fold yourself.',
     },
   },
 

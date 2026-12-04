@@ -10,7 +10,7 @@ export const kommunikationsdesign = {
     kategorie: {
       title: 'Communication Design',
       kurz: 'Corporate design, campaigns and editorial.',
-      lead: 'Corporate design, campaigns and editorial for restaurants, trades, medical practices and schools.',
+      lead: 'Corporate design, campaigns and editorial for restaurants, a trades business, a practice and a university.',
       schritte: [
         {
           title: 'Listen and analyse',
@@ -18,7 +18,7 @@ export const kommunikationsdesign = {
         },
         {
           title: 'Concept',
-          text: 'One clear idea that can be explained in a single sentence — it carries every decision that follows.',
+          text: 'One idea that fits in a single sentence. I measure every later decision against it.',
         },
         {
           title: 'Design and system',
@@ -26,20 +26,20 @@ export const kommunikationsdesign = {
         },
         {
           title: 'Artwork and handover',
-          text: 'Print-ready files, a style guide and templates, so the design lives on without me.',
+          text: 'Print-ready files, a style guide and templates the client can keep working with without me.',
         },
       ],
     },
     projekte: {
       handwerkerexperten: {
-        subtitle: 'Two brands, one stationery system',
+        subtitle: 'Two brands under one roof',
         description:
           'Killes und Benz Immobilien runs two divisions: Verwalterexperten for property and ' +
           'office management, Handwerkerexperten for project and damage management. Both ' +
           'needed a shared visual language without one obscuring the other.',
         role: 'Redesign, design, artwork',
         client: 'Killes und Benz Immobilien OHG, Fellbach',
-        pull: 'Two divisions, one roof — the logo takes the shape of the house literally.',
+        pull: 'Two divisions, one roof. The logo takes the shape of the house literally.',
       },
       'chiro-med': {
         subtitle: 'Corporate design for a chiropractic practice',
@@ -50,7 +50,7 @@ export const kommunikationsdesign = {
         subtitle: 'Two campaigns for the School of Design and Media',
         role: 'Concept, strategy, design',
         client: 'Furtwangen University',
-        pull: 'SoDaM FAKE — a campaign that admits it is one.',
+        pull: 'SoDaM FAKE: a campaign that admits it is one.',
       },
       fischerhuette: {
         subtitle: 'Restaurant communication in Plochingen',
@@ -61,16 +61,6 @@ export const kommunikationsdesign = {
         subtitle: 'Brand presentation for a studio',
         role: 'Analysis, outward communication, trend research, client acquisition, video production',
         client: 'Step V Studio',
-      },
-      kamamuta: {
-        subtitle: 'A magazine about being moved',
-        description:
-          'Kama muta is the sudden feeling that arises when closeness becomes unexpectedly ' +
-          'tangible — goosebumps at an embrace, tears at a stranger’s song. The magazine does ' +
-          'not try to explain the feeling but to produce it. It has since become an ' +
-          'installation that delivers exactly that in a room.',
-        role: 'Concept, design, photography, illustration',
-        pull: 'In Lak’ech — I am another you.',
       },
       citydep: {
         subtitle: 'Storyboards and trailers in a VHS look',
@@ -139,16 +129,6 @@ export const kommunikationsdesign = {
         subtitle: 'Paraqitje marke për një studio',
         role: 'Analizë, komunikim i jashtëm, kërkim trendesh, gjetje klientësh, prodhim videosh',
         client: 'Step V Studio',
-      },
-      kamamuta: {
-        subtitle: 'Një revistë për ndjesinë e të prekurit',
-        description:
-          'Kama muta është ndjenja e papritur që lind kur afërsia bëhet befas e prekshme — ' +
-          'mornica në një përqafim, lot nga një këngë e huaj. Revista nuk kërkon ta shpjegojë ' +
-          'ndjenjën, por ta prodhojë. Prej saj tashmë ka dalë një instalim që e bën pikërisht ' +
-          'këtë në hapësirë.',
-        role: 'Koncept, dizajn, fotografi, ilustrim',
-        pull: 'In Lak’ech — unë jam një ti tjetër.',
       },
       citydep: {
         subtitle: 'Storyboard-e dhe trailer-a në pamje VHS',

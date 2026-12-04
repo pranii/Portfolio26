@@ -7,8 +7,8 @@ export const site = {
   role: 'Creative Director · Creative Coding · Installationen', // steht unter dem Namen
   intro:
     'Creative Director mit Schwerpunkt auf Creative Coding und Installationen. Ich baue ' +
-    'Dinge, die man betritt, bedient oder in die Hand nimmt — vom Automaten im öffentlichen ' +
-    'Raum bis zum Heft, das man selbst faltet.',
+    'Dinge, die man betritt, bedient oder in die Hand nimmt: einen Automaten, an dem zwei ' +
+    'Fremde gleichzeitig drücken müssen, oder ein Heft, das man selbst faltet.',
   email: 'pranverapelaj@outlook.de',
   links: [
     { label: 'E-Mail', href: 'mailto:pranverapelaj@outlook.de' },
@@ -29,10 +29,9 @@ export const site = {
     instagram: { label: '@prejni.design', href: 'https://www.instagram.com/prejni.design/' },
     kernkompetenz: 'Creative Coding und Installationen',
     text:
-      'Ich gestalte an der Stelle, an der Print, Digitales und Raum aufhören, getrennte ' +
-      'Disziplinen zu sein: Installationen, die man betritt, Hefte, die man faltet, Automaten, ' +
-      'die zwei Fremde ins Gespräch bringen. Was dabei entsteht, soll nicht erklären, sondern ' +
-      'erfahrbar machen.',
+      'Ich baue Installationen, die man betritt, Hefte, die man faltet, und Automaten, an ' +
+      'denen zwei Fremde gemeinsam drücken müssen. Konzept, Code und Verkabelung mache ich ' +
+      'oft selbst. Am Ende stehe ich daneben und schaue zu, was die Leute damit anstellen.',
     /**
      * Wofuer ich welches Programm benutze. Die Uebersicht auf der Seite
      * baut sich aus den Projekten selbst — hier steht nur, in welches
@@ -94,27 +93,27 @@ export const site = {
       {
         title: 'Rahmen setzen',
         text:
-          'Am Anfang steht ein grober Styleguide und ein klares Ziel, gemeinsam mit Kundschaft ' +
-          'oder Team festgelegt. Wer weiß, worauf er zuarbeitet, diskutiert später über ' +
-          'Entscheidungen statt über Geschmack.',
+          'Mit Kundschaft oder Team lege ich zuerst einen groben Styleguide und ein Ziel fest. ' +
+          'Wenn später zwei Entwürfe konkurrieren, entscheidet dieses Ziel und nicht, wem ' +
+          'welcher besser gefällt.',
       },
       {
         title: 'Brainstorm',
         text:
-          'Dann wird das Projekt konkret: offene Runde, viele Richtungen, am Ende eine Idee, ' +
-          'die sich in einem Satz erklären lässt — und die den Rahmen von vorhin trägt.',
+          'Dann wird das Projekt konkret: eine offene Runde mit vielen Richtungen. Übrig ' +
+          'bleibt eine Idee, die sich in einem Satz erklären lässt und in den Rahmen passt.',
       },
       {
         title: 'Aufgaben verteilen',
         text:
-          'Wer macht was bis wann? Jede Aufgabe bekommt einen Namen und ein Datum. Das hält ' +
-          'die Verantwortung sichtbar und die Abstimmung kurz.',
+          'Jede Aufgabe bekommt einen Namen und ein Datum. So sieht jeder, wer wofür ' +
+          'zuständig ist, und die Abstimmungen bleiben kurz.',
       },
       {
         title: 'Distribution',
         text:
-          'Zum Schluss steht die Frage, wo die Arbeit landet: Druckdaten, Kanäle, Formate, ' +
-          'Ausspielung. Ein Entwurf ist erst fertig, wenn er dort funktioniert, wo er hinsoll.',
+          'Zum Schluss klären wir, wo die Arbeit landet: Druckdaten, Kanäle, Formate, ' +
+          'Ausspielung. Fertig ist ein Entwurf erst, wenn er an diesem Ort funktioniert.',
       },
     ],
   },
@@ -159,7 +158,7 @@ export const spiel = {
   slug: 'botlnick',
   title: 'BOTLNICK',
   untertitel: 'Sammle Pfandflaschen und finde hinaus',
-  beschreibung: 'Im Game Jam entstanden: Kein Download nötig.',
+  beschreibung: 'In vier Tagen beim Game Jam entstanden. Läuft ohne Download im Browser.',
   steuerung: [
     ['W A S D', 'Bewegen'],
     ['Maus', 'Umsehen'],

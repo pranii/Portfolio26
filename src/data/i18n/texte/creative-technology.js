@@ -10,23 +10,23 @@ export const creativeTechnology = {
     kategorie: {
       title: 'Creative Technology',
       kurz: 'Installations, interaction and prototypes.',
-      lead: 'Installations, interaction and prototypes — work in which technology becomes the material.',
+      lead: 'Installations, interaction and prototypes. For example a machine that two strangers have to press at the same time, or a lecture hall where a tone rises forever.',
       schritte: [
         {
           title: 'Find a question',
-          text: 'At the start there is a feeling or an observation, not the technology. Only once it is clear what someone should experience do I look for the tool.',
+          text: 'I start with an observation, such as how warily two strangers meet on a staircase. I look for the tool once it is clear what someone should experience.',
         },
         {
           title: 'Build fast',
-          text: 'Cheap prototypes out of a Raspberry Pi, TouchDesigner or cardboard — ten rough attempts beat one perfect one.',
+          text: 'The first attempts cost almost nothing: paper, chalk, a Raspberry Pi, a scene in TouchDesigner. For In Lak’ech, chalk on asphalt barely stopped anyone, and I wanted to know that early.',
         },
         {
           title: 'Test with people',
-          text: 'I let others try and I watch. What they do says more than what they say about it.',
+          text: 'I let others try it and watch, instead of asking them afterwards. For Inner Flow, one test session showed that traffic-light colours sort feelings into right and wrong.',
         },
         {
           title: 'Shape the space',
-          text: 'Light, sound, paths and sequence decide whether the technology disappears and only the experience remains.',
+          text: 'I plan light, sound and the route through a room as carefully as the technology. In Multi Shepard only one path leads through the lecture hall, so everyone hears the same tone on the same stretch.',
         },
       ],
     },
@@ -34,47 +34,69 @@ export const creativeTechnology = {
       rreth: {
         subtitle: 'Take It All Off // Break the Silence',
         description:
-          'Rreth — Albanian for circle — has run since 2020: it began with a small magazine, ' +
-          'grew into a walk-through video installation about complex post-traumatic stress ' +
-          'disorder, and in 2028 becomes an exhibition that brings both together.',
+          'Rreth is Albanian for circle. The project has run since 2020: first a small ' +
+          'magazine, then a walk-through video installation about complex post-traumatic ' +
+          'stress disorder. In 2028 an exhibition is meant to bring both together.',
         role: 'Concept, research, direction, editing, sound design, installation',
         pull: 'The sudden silence is almost louder than the noise.',
       },
       'in-lakech': {
         subtitle: 'An encounter machine for public space',
         description:
-          '“In Lak’ech” is a Mayan greeting: I am another you. A machine that brings two ' +
-          'strangers together — a video game in the look of a Nokia 3310 running on a ' +
-          'Raspberry Pi, operated with two arcade buttons. It only continues when both press ' +
-          'at the same time.',
-        role: 'Concept, design, programming',
+          'A machine for two strangers: it only goes on when both press at the same time. At ' +
+          'the end a camera fires and a receipt printer prints the encounter. The name is a ' +
+          'Mayan greeting and means: I am another you.',
+        role: 'Concept, design, programming, wiring, testing',
         pull: 'Through you I become myself.',
       },
       nostalgia: {
         subtitle: 'Interactive video installation',
-        role: 'Concept, design, interaction',
-        client: 'Städtische Galerie Villingen-Schwenningen, March–April 2026',
-        pull: 'What remains when the appearance deceives?',
+        description:
+          'Step in front of the camera and you are split into two layers: a soft dream world ' +
+          'behind, hard, angular glitches in front. The further you move from the centre, the ' +
+          'more the balance tips. A video installation about home when you originally come ' +
+          'from another country.',
+        role: 'Concept, design',
+        kontext: 'Städtische Galerie Villingen-Schwenningen, March–April 2026',
+        client: 'Julia Mamani and Cara Brüggendieck',
+        pull: 'What remains when appearances deceive?',
       },
       'shepard-tone': {
         subtitle: 'Audiovisual installation',
+        description:
+          'The Shepard tone is an auditory illusion: the pitch seems to rise forever and never ' +
+          'arrives. Multi Shepard puts it in a lecture hall. The tone is already running before ' +
+          'anyone comes in, and whoever walks down changes it with every step.',
         role: 'Concept, spatial design, sound',
         pull: 'Can I trust my senses at all?',
       },
       interaktionsdesign: {
         title: 'Inner Flow',
         subtitle: 'Multimodal visualisation of emotional states',
-        role: 'Concept, research, prototype',
-        client: 'Furtwangen University, Prof. Dr.-Ing. Thomas Schlegel',
+        description:
+          'Many clients in therapy cannot find words for how they feel. Inner Flow reads face, ' +
+          'voice and pulse during the session and draws a curve from them. It gives ' +
+          'therapists something to talk about; it makes no diagnosis.',
+        role: 'Expert interviews, video and audio analysis, prototype, evaluation',
+        kontext: 'MA Design of Interactive Media, supervised by Prof. Dr.-Ing. Thomas Schlegel',
+        pull: 'A technical tool must not get in the way of building trust.',
       },
       zodizine: {
-        subtitle: 'A banal thing — a zine machine',
+        subtitle: 'A machine that prints zines',
         description:
-          'A station where visitors enter their date of birth and get a personal zine ' +
-          'printed — calculated from the Chinese, Indian and Celtic zodiacs. Everything runs ' +
-          'offline on a Raspberry Pi.',
+          'Visitors enter their date of birth and get a personal zine printed, worked out from ' +
+          'the Chinese, Indian and Celtic zodiacs. Everything runs offline on a Raspberry Pi.',
         role: 'Concept, technical realisation',
-        pull: 'Banality as input, interaction as amplifier, emotion as the goal.',
+        pull: 'A date of birth turns into a booklet.',
+      },
+      kamamuta: {
+        subtitle: 'Table for two',
+        description:
+          'Two strangers sit down at a laid table in the middle of the city. A plaster ' +
+          'balloon arrives on a silver tray, and they have to break it open together.',
+        role: 'Concept, staging, design, realisation',
+        kontext: 'Performance in public space, Stuttgart, planned for summer 2027',
+        pull: 'Through you I become myself.',
       },
     },
   },

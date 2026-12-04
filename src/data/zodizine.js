@@ -366,5 +366,5 @@ export const keltisch = [
 export const zine = {
   titel: 'ZODIZINE',
   untertitel: 'Ein Heft, nur für diesen einen Tag',
-  faltung: 'Dreimal falten, einmal schneiden — die Anleitung liegt dem Druck bei.',
+  faltung: 'Dreimal falten, einmal schneiden. Die Anleitung liegt dem Druck bei.',
 };
