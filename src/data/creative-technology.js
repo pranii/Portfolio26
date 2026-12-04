@@ -65,7 +65,7 @@ export const projects = [
     subtitle: 'Take It All Off // Break the Silence',
     cover: 'header',
     description:
-      'Seit 2020: erst ein Magazin, dann eine begehbare Videoinstallation über komplexe PTBS. 2028 folgt eine Ausstellung.',
+      'Seit 2020: erst ein Magazin, dann eine begehbare Videoinstallation über komplexe PTBS.',
     year: '2020–2025',
     role: 'Konzeption, Recherche, Regie, Videoschnitt, Sounddesign, Rauminstallation',
     kontext:

@@ -34,7 +34,7 @@ export const creativeTechnology = {
       rreth: {
         subtitle: 'Take It All Off // Break the Silence',
         description:
-          'Since 2020: first a magazine, then a walk-through video installation about complex PTSD. An exhibition follows in 2028.',
+          'Since 2020: first a magazine, then a walk-through video installation about complex PTSD.',
         role: 'Concept, research, direction, editing, sound design, installation',
         pull: 'The sudden silence is almost louder than the noise.',
       },
