@@ -17,23 +17,23 @@ export const game = {
     kategorie: {
       title: 'Game',
       kurz: 'Games and game design.',
-      lead: 'Two games, both playable here in the browser: a 3D game from a four-day game jam and a story game from a seminar.',
+      lead: 'Two games, both playable in the browser.',
       schritte: [
         {
           title: 'Define the feel',
-          text: 'Before anything gets built, we decide how the game should feel. For Botlnick that meant empty rooms, reverb and silence.',
+          text: 'For Botlnick: empty rooms, reverb and silence.',
         },
         {
           title: 'Build the world',
-          text: 'The world gets built in Blender. Our own assets come before bought ones, as far as time allows.',
+          text: 'In Blender, with our own assets where possible.',
         },
         {
           title: 'Make it playable',
-          text: 'Godot adds controls, logic and interaction. Even a grey prototype has to be fun.',
+          text: 'In Godot. Even the grey prototype has to be fun.',
         },
         {
           title: 'Test and refine',
-          text: 'Let others play, watch and fix things until difficulty and pace feel right.',
+          text: 'Let others play and fix what they find.',
         },
       ],
     },
@@ -41,18 +41,14 @@ export const game = {
       'botlnick-gamejam': {
         subtitle: 'An exploration game in Godot, built in a four-day game jam',
         description:
-          'Nick collects deposit bottles in an empty building and uses them to unlock ' +
-          'abilities until he finds the way out. What everyone else treats as rubbish is the ' +
-          'currency here.',
+          'Nick collects deposit bottles, unlocks abilities with them and looks for the exit.',
         role: 'Game design, 3D, level design, documentation',
         pull: 'What others throw away is what the player needs.',
       },
       umakeitgram: {
         subtitle: 'A game in 166 steps',
         description:
-          'A video game about an AI assistant “supporting” someone fresh out of school in ' +
-          'building a social media career. At every fork you decide, and the bar along the ' +
-          'bottom keeps count.',
+          'An AI helps you towards a social media career. The bar at the bottom keeps count.',
         role: 'Concept, story, game design',
         client: 'Furtwangen University, course “Media Counter-Cultures”',
         pull: 'You are the result of the experiment.',

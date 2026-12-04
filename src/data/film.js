@@ -16,7 +16,7 @@
 export const category = {
   slug: 'film',
   title: 'Film',
-  lead: 'Kurzfilm, Musikvideo, Werbefilm, Trailer und Animation. Oft zeichne ich vorher das Storyboard und schneide am Ende selbst.',
+  lead: 'Kurzfilm, Musikvideo, Werbefilm, Trailer und Animation.',
   /**
    * "So gehe ich vor" — erscheint unter dem Karussell. Vier Schritte
    * sind ideal, mehr oder weniger geht auch.
@@ -24,19 +24,19 @@ export const category = {
   vorgehen: [
     {
       title: 'Idee und Recherche',
-      text: 'Ich sammle Bilder, Musik und Referenzen, bis klar ist, wie sich der Film anfühlen soll.',
+      text: 'Bilder, Musik und Referenzen sammeln.',
     },
     {
       title: 'Storyboard',
-      text: 'Jede Einstellung wird vorher gezeichnet. So wissen alle am Set, was gebraucht wird, und der Drehtag bleibt planbar.',
+      text: 'Jede Einstellung wird vorher gezeichnet.',
     },
     {
       title: 'Dreh',
-      text: 'Kamera, Licht und Regie. Was am Set ungeplant passiert, darf bleiben, wenn es dem Film hilft.',
+      text: 'Kamera, Licht und Regie.',
     },
     {
       title: 'Schnitt und Ton',
-      text: 'Im Schnitt entsteht der Rhythmus. Farbe und Sounddesign geben dem Film zum Schluss seinen Charakter.',
+      text: 'Rhythmus, Farbe und Sounddesign.',
     },
   ],
   /**
@@ -62,8 +62,7 @@ export const projects = [
     subtitle: 'Kurzfilm: what love prompts us to do',
     cover: 'header',
     description:
-      'Ein Kurzfilm über die vielen Gesichter der Liebe, gedreht im Februar 2025 in Frankfurt. ' +
-      'Konzept, Dreh und Schnitt habe ich zusammen mit Dardan Shala gemacht.',
+      'Kurzfilm über die Gesichter der Liebe. Frankfurt, Februar 2025, mit Dardan Shala.',
     year: '2025',
     role: 'Konzept, Regie, Schnitt',
     kontext: 'Kurzfilm, Februar 2025. Besetzt über ein offenes Casting auf Instagram und TikTok',
@@ -91,7 +90,7 @@ export const projects = [
     title: 'Improtheater',
     cover: 'header',
     subtitle: 'Trailer für ein Improvisationstheaterstück',
-    description: 'Ein Improvisationstheaterstück, gefilmt und zu einem Trailer geschnitten.',
+    description: 'Ein Improtheaterstück, gefilmt und zum Trailer geschnitten.',
     year: '2026',
     kontext: 'Landestheater Tübingen, Juli 2026',
     role: 'Kamera, Schnitt',
@@ -102,10 +101,7 @@ export const projects = [
     chapters: [
       {
         title: 'Der Trailer',
-        text:
-          'Gedreht im Juli 2026 in Tübingen beim Landestheater, zusammen mit Joscha Reuther und ' +
-          'Jan Bangert. Niemand weiß vorher, wo eine Szene hingeht, und wiederholen lässt sie ' +
-          'sich nicht.',
+        text: 'Landestheater Tübingen, Juli 2026, mit Joscha Reuther und Jan Bangert. Jede Szene gibt es nur einmal.',
         files: [],
         embed: 'https://vimeo.com/1227665449/8897decc48',
       },
@@ -116,9 +112,7 @@ export const projects = [
     title: 'Musikvideos',
     subtitle: 'Videos für Ereza und Jeriko',
     cover: 'header',
-    description:
-      'Für Ereza führe ich Regie, stehe an der Kamera und schneide. Bei Jeriko war ich für die ' +
-      'VFX zuständig.',
+    description: 'Regie, Kamera und Schnitt für Ereza, VFX für Jeriko.',
     year: '2025',
     role: 'Regie, Kamera, Schnitt',
     kontext: 'Musikvideo, Visualizer und Promomaterial',
@@ -134,17 +128,13 @@ export const projects = [
     chapters: [
       {
         title: 'Mit Ereza',
-        text:
-          'Ereza ist mittlerweile eine Freundin. Das verändert die Arbeit. Wir besprechen Ideen ' +
-          'lange, bevor eine Kamera im Raum steht.',
+        text: 'Ereza ist eine Freundin. Ideen besprechen wir lange vor dem Dreh.',
         files: [],
         textOnly: true,
       },
       {
         title: 'A kishe guxu?',
-        text:
-          'Das Musikvideo ist offiziell veröffentlicht. Dazu kam der Visualizer, der auf ' +
-          'Instagram lief. Ein Beispiel aus der Promophase reiche ich noch nach.',
+        text: 'Offiziell veröffentlicht, dazu ein Visualizer für Instagram.',
         files: ['ereza'],
         layout: 'stack',
         embed: [
@@ -154,9 +144,7 @@ export const projects = [
       },
       {
         title: 'Jeriko: Pay Me',
-        text:
-          'Jeriko ist Rapper aus Frankfurt. Beim Musikvideo zu „Pay Me“ war ich für die VFX ' +
-          'zuständig.',
+        text: 'VFX für den Frankfurter Rapper Jeriko.',
         files: [],
         embed: 'https://www.instagram.com/reel/DEfoY2eo6Km/',
       },
@@ -167,8 +155,7 @@ export const projects = [
     title: 'Huginn',
     subtitle: 'Zwei Werbefilme für Bar und Frühstück',
     cover: 'header',
-    description:
-      'Für Huginn Lounge & Arts habe ich zwei Werbefilme konzipiert, einen für die Bar und einen fürs Frühstück.',
+    description: 'Zwei Werbefilme für Huginn Lounge & Arts: Bar und Frühstück.',
     year: '2025', // TODO
     role: 'Konzept, Storyboard, Kamera',
     auftrag: 'Huginn Lounge & Arts',
@@ -178,11 +165,7 @@ export const projects = [
     chapters: [
       {
         title: 'The Perfect Martini',
-        text:
-          'Das Konzept kam von Guy Buffet und seiner Serie „The Perfect Martini“: gemalte ' +
-          'Szenen, in denen das Glas die Hauptrolle spielt. Zwölf Bilder aus den Phasen ' +
-          'Preparation, Shaking und Finishing wurden Bild für Bild in Bewegung übersetzt, dazu die ' +
-          'Kameraeinstellungen für beide Fassungen: Slow Shutter und normal.',
+        text: 'Nach Guy Buffets Serie: zwölf gemalte Bilder in Bewegung übersetzt, in Slow Shutter und normal.',
         files: ['guy-buffet'],
         layout: 'wide',
         embed: 'https://youtube.com/shorts/bi1_YXsKkaI',
@@ -199,10 +182,7 @@ export const projects = [
     title: 'The Art of Peace',
     subtitle: 'Anime-Pilotfolge über Aikido',
     cover: 'header',
-    description:
-      'Ein Teamprojekt mit dem Ziel, das Interesse an Aikido wiederzubeleben. Entstanden sind ' +
-      'zwei Dinge: ein VR-Spiel und die Pilotfolge einer Anime-Serie. Mein Teil war das ' +
-      'Storyboard und dessen Animation.',
+    description: 'Storyboard und Animation für die Pilotfolge einer Anime-Serie über Aikido.',
     role: 'Storyboard, Animation',
     year: '2022',
     kontext: 'Teamprojekt an der Hochschule Furtwangen',
@@ -217,24 +197,13 @@ export const projects = [
     chapters: [
       {
         title: 'Ueshiba',
-        text:
-          'Morihei Ueshiba hat Aikido Mitte des 20. Jahrhunderts aus mehreren Strömungen ' +
-          'zusammengeführt. Die Technik kommt aus dem Daitō-ryū Aiki-jūjutsu, der Umgang mit ' +
-          'dem Gegner aus dem Zen: nicht gewinnen, sondern auflösen. Dazu kommt die Ōmoto-kyō, ' +
-          'eine shintoistische Bewegung, aus der Ueshiba den Gedanken nahm, dass Kampfkunst dem ' +
-          'Schutz allen Lebens dient. Und das Prinzip des Ki, die Kraft, die man nicht gegen ' +
-          'den anderen richtet, sondern mit ihm führt. Uns war wichtig, dass die Geschichte das ' +
-          'Wesen der Kampfkunst widerspiegelt und nicht nur von ihr handelt.',
+        text: 'Aikido will Konflikte auflösen statt gewinnen. Die Geschichte sollte genau das zeigen.',
         files: [],
         textOnly: true,
       },
       {
         title: 'Dreiundzwanzig Szenen',
-        text:
-          'Ein junger Schüler Ueshibas begreift das Wesen des Aikido durch eine Begegnung mit ' +
-          'einem Betrunkenen im Zug. Der Konflikt löst sich auf, ohne dass jemand zuschlägt. ' +
-          'Alle 23 Szenen wurden gezeichnet und zu einer animierten Fassung mit Musik und Ton ' +
-          'gebracht. Szene 13, die Schlüsselszene im Zugwagen, habe ich in Blender animiert.',
+        text: 'Ein Schüler Ueshibas trifft im Zug auf einen Betrunkenen. 23 Szenen, Szene 13 habe ich in Blender animiert.',
         files: [],
         embed: 'https://player.vimeo.com/video/669799645',
       },

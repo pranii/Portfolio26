@@ -10,33 +10,30 @@ export const kommunikationsdesign = {
     kategorie: {
       title: 'Communication Design',
       kurz: 'Corporate design, campaigns and editorial.',
-      lead: 'Corporate design, campaigns and editorial for restaurants, a trades business, a practice and a university.',
+      lead: 'Corporate design, campaigns and editorial.',
       schritte: [
         {
           title: 'Listen and analyse',
-          text: 'What defines the client, who should be reached, what is already there? The briefing grows out of that.',
+          text: 'The briefing grows out of that.',
         },
         {
           title: 'Concept',
-          text: 'One idea that fits in a single sentence. I measure every later decision against it.',
+          text: 'One idea that fits in a sentence.',
         },
         {
           title: 'Design and system',
-          text: 'Logo, colours, type and grid become a system that works on paper and on screen.',
+          text: 'Logo, colours, type and grid.',
         },
         {
           title: 'Artwork and handover',
-          text: 'Print-ready files, a style guide and templates the client can keep working with without me.',
+          text: 'Print files, style guide and templates.',
         },
       ],
     },
     projekte: {
       handwerkerexperten: {
         subtitle: 'Two brands under one roof',
-        description:
-          'Killes und Benz Immobilien runs two divisions: Verwalterexperten for property and ' +
-          'office management, Handwerkerexperten for project and damage management. Both ' +
-          'needed a shared visual language without one obscuring the other.',
+        description: 'Two divisions of Killes und Benz, one shared mark.',
         role: 'Redesign, design, artwork',
         client: 'Killes und Benz Immobilien OHG, Fellbach',
         pull: 'Two divisions, one roof. The logo takes the shape of the house literally.',

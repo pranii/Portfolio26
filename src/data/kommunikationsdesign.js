@@ -16,7 +16,7 @@
 export const category = {
   slug: 'kommunikationsdesign',
   title: 'Kommunikations­design', // ­: unsichtbare Trennstelle fuer schmale Bildschirme
-  lead: 'Corporate Design, Kampagnen und Editorial für Gastronomie, Handwerk, eine Praxis und eine Hochschule.',
+  lead: 'Corporate Design, Kampagnen und Editorial.',
   /**
    * "So gehe ich vor" — erscheint unter dem Karussell. Vier Schritte
    * sind ideal, mehr oder weniger geht auch.
@@ -24,19 +24,19 @@ export const category = {
   vorgehen: [
     {
       title: 'Zuhören und analysieren',
-      text: 'Was macht den Auftraggeber aus, wer soll erreicht werden, was gibt es schon? Daraus entsteht das Briefing.',
+      text: 'Daraus entsteht das Briefing.',
     },
     {
       title: 'Konzept',
-      text: 'Eine Idee, die sich in einem Satz erklären lässt. An ihr messe ich jede spätere Entscheidung.',
+      text: 'Eine Idee, die in einen Satz passt.',
     },
     {
       title: 'Gestaltung und System',
-      text: 'Logo, Farben, Schrift und Raster werden zu einem System, das auf Papier und Bildschirm funktioniert.',
+      text: 'Logo, Farben, Schrift und Raster.',
     },
     {
       title: 'Reinzeichnung und Übergabe',
-      text: 'Druckfertige Daten, Styleguide und Vorlagen, mit denen der Auftraggeber ohne mich weiterarbeiten kann.',
+      text: 'Druckdaten, Styleguide und Vorlagen.',
     },
   ],
   /**
@@ -52,11 +52,7 @@ export const projects = [
     title: 'Handwerkerexperten',
     subtitle: 'Zwei Marken unter einem Dach',
     cover: 'header',
-    description:
-      'Killes und Benz Immobilien betreibt zwei Geschäftsbereiche: die Verwalterexperten ' +
-      'für Immobilien- und Büromanagement, die Handwerkerexperten für Projekt- und ' +
-      'Schadensmanagement. Beide brauchten eine gemeinsame Formsprache, ohne sich ' +
-      'gegenseitig zu verdecken.',
+    description: 'Zwei Geschäftsbereiche von Killes und Benz, ein gemeinsames Zeichen.',
     year: '2025', // TODO
     role: 'Redesign, Gestaltung, Reinzeichnung',
     auftrag: 'Killes und Benz Immobilien OHG, Fellbach',
@@ -66,30 +62,19 @@ export const projects = [
     chapters: [
       {
         title: 'Die Krone muss weg',
-        text:
-          'Ausgangspunkt war das alte Logo von Killes und Benz, eine Wortmarke mit Krone, die ' +
-          'weder zum Immobilien- noch zum Handwerksbereich passte. Die Aufgabe lag dazwischen: ' +
-          'Zwei Bereiche brauchen ein gemeinsames Zeichen, damit man sie einem Haus zuordnet, ' +
-          'und genug Eigenes, damit niemand den Handwerker anruft, wenn er die Verwaltung meint.',
+        text: 'Das alte Logo mit Krone passte zu keinem der beiden Bereiche.',
         files: ['ursprungslogo'],
         layout: 'stack',
       },
       {
         title: 'Ein Dach, zwei Farben',
-        text:
-          'Aus dem Dach wurde das gemeinsame Zeichen: ein Winkel, der sich für beide Bereiche ' +
-          'wiederholt und sie farblich trennt: Grün für die Verwalterexperten, Gelb für die ' +
-          'Handwerkerexperten.',
+        text: 'Ein Dachwinkel für beide: Grün für die Verwalter, Gelb für die Handwerker.',
         files: ['logo-kombiniert', 'anwendung'],
         layout: 'track',
       },
       {
         title: 'Was man übergibt',
-        text:
-          'Jede Visitenkarte trägt vorne den Namen, hinten das Logo des jeweiligen Bereichs. ' +
-          'Beim Übergeben ist sofort klar, aus welchem Haus jemand kommt. Dazu zwei Flyer für ' +
-          'die Akquise und zum Schluss die stillste Anwendung: ein Briefbogen, der die Dachform ' +
-          'nur noch andeutet.',
+        text: 'Visitenkarten, zwei Flyer und ein Briefbogen.',
         files: [
           'visitenkarte',
           'flyer-digital-handwerker',
@@ -197,9 +182,7 @@ export const projects = [
     title: 'SoDaM',
     subtitle: 'Zwei Kampagnen für die School of Design and Media',
     cover: 'header',
-    description:
-      'Zwei Kampagnen mit demselben Ziel und gegensätzlichen Mitteln: eine leise, die sich an ' +
-      'eine Serie anlehnt, und eine laute, die vom Plakat herunter angreift.',
+    description: 'Zwei Kampagnen für die School of Design and Media: eine leise, eine laute.',
     year: '2025', // TODO
     role: 'Konzept, Strategie, Gestaltung',
     auftrag: 'Hochschule Furtwangen',
@@ -209,40 +192,25 @@ export const projects = [
     chapters: [
       {
         title: 'Konzeptarbeit',
-        text:
-          'Die School of Design and Media brauchte eine Kampagne, die Studieninteressierte ' +
-          'erreicht, ohne wie Hochschulwerbung auszusehen. Sobald eine Institution über sich ' +
-          'selbst spricht, hört die Zielgruppe weg. Die beiden Ideen unten sind Konzepte, die ' +
-          'aus Zeitgründen zurückgelegt wurden.',
+        text: 'Hochschulwerbung, die nicht danach aussieht. Beide Ideen sind Konzepte geblieben.',
         files: [],
         textOnly: true,
       },
       {
         title: 'Victorious',
-        text:
-          'Szenen der Serie „Victorious“ werden nachgestellt, weil die Hochschule inhaltlich ' +
-          'parallel zur Serie liegt. Die Videos habe ich konzipiert, gedreht und geschnitten, ' +
-          'dazu Bilder für Social Media gemacht und auf Messen gesprochen. Geplant war, über ' +
-          'TikTok und Instagram nach und nach Hinweise zu verstecken und erst langsam ' +
-          'aufzudecken, dass hier eine Serie nachgeahmt wird.',
+        text: 'Szenen der Serie „Victorious“ nachgestellt, von mir konzipiert, gedreht und geschnitten.',
         files: ['socialmediaauftritt'],
         layout: 'track',
       },
       {
         title: 'Kampagne zum Schulende',
-        text:
-          'Die zweite Kampagne setzt auf Live-Action: Die Plakate „attackieren“ Schüler ' +
-          'förmlich. Der Witz liegt im Widerspruch: ein Motiv, das angreift, und dahinter die ' +
-          'Einladung einer Hochschule. Dazu ein Stempel, mit dem man Gegenstände oder ' +
-          'Mitschüler kurzerhand „sodamisiert“.',
+        text: 'Plakate, die Schüler „attackieren“, und ein Stempel zum „Sodamisieren“.',
         files: ['plakat-01', 'plakat-02', 'plakat-03', 'plakat-alt'],
         layout: 'grid',
       },
       {
         title: 'Außenkommunikation',
-        text:
-          'Von Oktober 2025 bis August 2026 habe ich vor allem auf Instagram und YouTube ' +
-          'mitgewirkt.',
+        text: 'Instagram und YouTube, Oktober 2025 bis August 2026.',
         files: [],
         embed: [
           'https://www.instagram.com/reel/DPoii6bAhuc/',

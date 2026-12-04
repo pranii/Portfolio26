@@ -10,23 +10,23 @@ export const film = {
     kategorie: {
       title: 'Film',
       kurz: 'Short film, music video, animation and brand film.',
-      lead: 'Short films, music videos, commercials, trailers and animation. I often draw the storyboard first and cut the film myself at the end.',
+      lead: 'Short film, music video, commercial, trailer and animation.',
       schritte: [
         {
           title: 'Idea and research',
-          text: 'I collect images, music and references until it is clear how the film should feel.',
+          text: 'Collect images, music and references.',
         },
         {
           title: 'Storyboard',
-          text: 'Every shot is drawn beforehand. That way everyone on set knows what is needed and the shooting day stays plannable.',
+          text: 'Every shot is drawn beforehand.',
         },
         {
           title: 'Shoot',
-          text: 'Camera, light and direction. Whatever happens on set unplanned can stay if it helps the film.',
+          text: 'Camera, light and direction.',
         },
         {
           title: 'Edit and sound',
-          text: 'The rhythm is made in the edit. Colour and sound design give the film its character at the end.',
+          text: 'Rhythm, colour and sound design.',
         },
       ],
     },
@@ -34,41 +34,32 @@ export const film = {
       love: {
         subtitle: 'Short film: what love prompts us to do',
         description:
-          'A short film about the many faces of love, cast openly through Instagram and ' +
-          'TikTok. Shot in Frankfurt, February 2025. Conceived, filmed and edited together ' +
-          'with Dardan Shala.',
+          'Short film about the faces of love. Frankfurt, February 2025, with Dardan Shala.',
         role: 'Concept, direction, edit',
         pull: 'a story of perspective on love',
       },
       improtheater: {
         subtitle: 'Trailer for an improv theatre show',
-        description:
-          'An improvised theatre show at the Landestheater Tübingen, filmed and cut into a ' +
-          'trailer. Nobody knows where a scene is going, and the camera gets no second take. ' +
-          'Shot together with Joscha Reuther and Jan Bangert.',
+        description: 'An improv theatre show at the Landestheater Tübingen, cut into a trailer.',
         role: 'Camera, edit',
         pull: 'There is no second take.',
       },
       musikvideos: {
         title: 'Music videos',
         subtitle: 'Videos for Ereza and Jeriko',
-        description: 'For Ereza I direct, shoot and edit. On Jeriko’s video I did the VFX.',
+        description: 'Direction, camera and edit for Ereza, VFX for Jeriko.',
         pull: 'We talk ideas through long before a camera is in the room.',
         role: 'Direction, camera, edit',
       },
       huginn: {
         subtitle: 'Two commercials for bar and breakfast',
-        description:
-          'For Huginn Lounge & Arts I developed two commercials, one for the bar and one for ' +
-          'breakfast.',
+        description: 'Two commercials for Huginn Lounge & Arts: bar and breakfast.',
         role: 'Concept, storyboard, camera',
         pull: 'A bar on one floor, an event space on the next.',
       },
       'art-of-peace': {
         subtitle: 'Anime pilot about aikido',
-        description:
-          'A team project meant to revive interest in aikido. It produced a VR game and the ' +
-          'pilot episode of an anime series. My part was the storyboard and its animation.',
+        description: 'Storyboard and animation for the pilot of an anime series about aikido.',
         role: 'Storyboard, animation',
         client: 'Team project at Furtwangen University',
         pull: 'Conflicts dissolve through harmony, not through force.',

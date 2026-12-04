@@ -5,10 +5,7 @@
 export const site = {
   name: 'PREJNI', // steht gross auf der Startseite
   role: 'Creative Director · Creative Coding · Installationen', // steht unter dem Namen
-  intro:
-    'Creative Director mit Schwerpunkt auf Creative Coding und Installationen. Ich baue ' +
-    'Dinge, die man betritt, bedient oder in die Hand nimmt: einen Automaten, an dem zwei ' +
-    'Fremde gleichzeitig drücken müssen, oder ein Heft, das man selbst faltet.',
+  intro: 'Creative Director für Creative Coding und Installationen.',
   email: 'pranverapelaj@outlook.de',
   links: [
     { label: 'E-Mail', href: 'mailto:pranverapelaj@outlook.de' },
@@ -28,10 +25,7 @@ export const site = {
     sprachen: ['Deutsch', 'Englisch', 'Albanisch'],
     instagram: { label: '@prejni.design', href: 'https://www.instagram.com/prejni.design/' },
     kernkompetenz: 'Creative Coding und Installationen',
-    text:
-      'Ich baue Installationen, die man betritt, Hefte, die man faltet, und Automaten, an ' +
-      'denen zwei Fremde gemeinsam drücken müssen. Konzept, Code und Verkabelung mache ich ' +
-      'oft selbst. Am Ende stehe ich daneben und schaue zu, was die Leute damit anstellen.',
+    text: 'Ich baue Installationen, Hefte und Automaten, vom Konzept bis zur Verkabelung.',
     /**
      * Wofuer ich welches Programm benutze. Die Uebersicht auf der Seite
      * baut sich aus den Projekten selbst — hier steht nur, in welches
@@ -92,28 +86,19 @@ export const site = {
     vorgehen: [
       {
         title: 'Rahmen setzen',
-        text:
-          'Mit Kundschaft oder Team lege ich zuerst einen groben Styleguide und ein Ziel fest. ' +
-          'Wenn später zwei Entwürfe konkurrieren, entscheidet dieses Ziel und nicht, wem ' +
-          'welcher besser gefällt.',
+        text: 'Zuerst Styleguide und Ziel festlegen.',
       },
       {
         title: 'Brainstorm',
-        text:
-          'Dann wird das Projekt konkret: eine offene Runde mit vielen Richtungen. Übrig ' +
-          'bleibt eine Idee, die sich in einem Satz erklären lässt und in den Rahmen passt.',
+        text: 'Viele Richtungen, am Ende eine Idee in einem Satz.',
       },
       {
         title: 'Aufgaben verteilen',
-        text:
-          'Jede Aufgabe bekommt einen Namen und ein Datum. So sieht jeder, wer wofür ' +
-          'zuständig ist, und die Abstimmungen bleiben kurz.',
+        text: 'Jede Aufgabe bekommt einen Namen und ein Datum.',
       },
       {
         title: 'Distribution',
-        text:
-          'Zum Schluss klären wir, wo die Arbeit landet: Druckdaten, Kanäle, Formate, ' +
-          'Ausspielung. Fertig ist ein Entwurf erst, wenn er an diesem Ort funktioniert.',
+        text: 'Fertig ist es erst dort, wo es hinsoll.',
       },
     ],
   },

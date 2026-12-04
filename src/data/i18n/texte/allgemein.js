@@ -10,10 +10,7 @@ export const allgemein = {
   en: {
     site: {
       role: 'Creative Director · Creative Coding · Installations',
-      intro:
-        'Creative director focused on creative coding and installations. I build things you ' +
-        'walk into, operate or hold: a machine that only goes on when two strangers press at ' +
-        'once, or a booklet you fold yourself.',
+      intro: 'Creative director for creative coding and installations.',
     },
   },
 
