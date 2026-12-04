@@ -35,7 +35,7 @@ export const film = {
         subtitle: 'Short film: what love prompts us to do',
         description:
           'Short film about the faces of love. Frankfurt, February 2025, with Dardan Shala.',
-        role: 'Concept, direction, edit',
+        role: 'Concept, direction',
         pull: 'a story of perspective on love',
       },
       improtheater: {
@@ -47,9 +47,8 @@ export const film = {
       musikvideos: {
         title: 'Music videos',
         subtitle: 'Videos for Ereza and Jeriko',
-        description: 'Direction, camera and edit for Ereza, VFX for Jeriko.',
-        pull: 'We talk ideas through long before a camera is in the room.',
-        role: 'Direction, camera, edit',
+        description: 'Production assistance and concept for Ereza, VFX for Jeriko.',
+        role: 'Production assistance, concept work, camera, edit',
       },
       huginn: {
         subtitle: 'Two commercials for bar and breakfast',
@@ -116,7 +115,7 @@ export const film = {
         description:
           'Ereza tashmë është mike, me të cilën bisedoj me kënaqësi ide për videoklipe dhe me të ' +
           'cilën kam punuar ngushtë disa herë — ndër të tjera për xhirimin e „A kishe guxu?".',
-        role: 'Regji, kamera, montazh',
+        role: 'Asistencë në produksion, koncept, kamera, montazh',
       },
       huginn: {
         subtitle: 'Qiradhënie hapësirash, faqe interneti dhe film imazhi',

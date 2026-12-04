@@ -57,35 +57,6 @@ export const category = {
 
 export const projects = [
   {
-    slug: 'love',
-    title: 'Love',
-    subtitle: 'Kurzfilm: what love prompts us to do',
-    cover: 'header',
-    description:
-      'Kurzfilm über die Gesichter der Liebe. Frankfurt, Februar 2025, mit Dardan Shala.',
-    year: '2025',
-    role: 'Konzept, Regie, Schnitt',
-    kontext: 'Kurzfilm, Februar 2025. Besetzt über ein offenes Casting auf Instagram und TikTok',
-    client: 'Dardan Shala',
-    tools: ['Photoshop', 'Premiere Pro'],
-    tags: ['Kurzfilm', 'Artwork', 'Casting'],
-    pull: 'a story of perspective on love',
-    chapters: [
-      {
-        title: 'Offenes Casting',
-        text: '',
-        files: ['love-03', 'love-01', 'love-02', 'love-04', 'love'],
-        layout: 'track',
-      },
-      {
-        title: 'Der Film',
-        text: '',
-        files: [],
-        embed: 'https://youtu.be/kmN_JAU1OH8',
-      },
-    ],
-  },
-  {
     slug: 'improtheater',
     title: 'Improtheater',
     cover: 'header',
@@ -112,14 +83,13 @@ export const projects = [
     title: 'Musikvideos',
     subtitle: 'Videos für Ereza und Jeriko',
     cover: 'header',
-    description: 'Regie, Kamera und Schnitt für Ereza, VFX für Jeriko.',
+    description: 'Produktionsassistenz und Konzept für Ereza, VFX für Jeriko.',
     year: '2025',
-    role: 'Regie, Kamera, Schnitt',
+    role: 'Produktionsassistenz, Mitarbeit am Konzept, Kamera, Schnitt',
     kontext: 'Musikvideo, Visualizer und Promomaterial',
     client: 'Ereza, Jeriko',
     tools: ['Premiere Pro', 'DaVinci Resolve'],
-    tags: ['Musikvideo', 'Regie', 'Schnitt'],
-    pull: 'Wir besprechen Ideen lange, bevor eine Kamera im Raum steht.',
+    tags: ['Musikvideo', 'Produktion', 'Schnitt'],
     extern: {
       href: 'https://www.youtube.com/watch?v=GhhHAptcLss',
       label: 'Video auf YouTube ansehen',
@@ -128,15 +98,14 @@ export const projects = [
     chapters: [
       {
         title: 'Mit Ereza',
-        text: 'Ereza ist eine Freundin. Ideen besprechen wir lange vor dem Dreh.',
+        text: 'Produktionsassistenz und Mitarbeit am Konzept für Ereza, Sängerin aus dem Kosovo.',
         files: [],
         textOnly: true,
       },
       {
         title: 'A kishe guxu?',
         text: 'Offiziell veröffentlicht, dazu ein Visualizer für Instagram.',
-        files: ['ereza'],
-        layout: 'stack',
+        files: [],
         embed: [
           'https://www.youtube.com/watch?v=GhhHAptcLss',
           'https://youtube.com/shorts/T42nvH19S1o',
@@ -212,6 +181,35 @@ export const projects = [
         text: 'Das animierte Storyboard hat den Medienpreis bekommen.',
         files: ['medienpreis-scan'],
         layout: 'wide',
+      },
+    ],
+  },
+  {
+    slug: 'love',
+    title: 'Love',
+    subtitle: 'Kurzfilm: what love prompts us to do',
+    cover: 'header',
+    description:
+      'Kurzfilm über die Gesichter der Liebe. Frankfurt, Februar 2025, mit Dardan Shala.',
+    year: '2025',
+    role: 'Konzept, Regie',
+    kontext: 'Kurzfilm, Februar 2025. Besetzt über ein offenes Casting auf Instagram und TikTok',
+    client: 'Dardan Shala',
+    tools: ['Photoshop', 'Premiere Pro'],
+    tags: ['Kurzfilm', 'Artwork', 'Casting'],
+    pull: 'a story of perspective on love',
+    chapters: [
+      {
+        title: 'Offenes Casting',
+        text: '',
+        files: ['love-03', 'love-01', 'love-02', 'love-04', 'love'],
+        layout: 'track',
+      },
+      {
+        title: 'Der Film',
+        text: '',
+        files: [],
+        embed: 'https://youtu.be/kmN_JAU1OH8',
       },
     ],
   },
