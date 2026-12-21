@@ -1,7 +1,9 @@
 import { defineConfig } from 'vite';
 import { resolve } from 'node:path';
+import { google } from './scripts/vite-google.mjs';
 
 export default defineConfig({
+  plugins: [google()],
   /**
    * Unterverzeichnis, unter dem die Seite laeuft.
    *

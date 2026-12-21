@@ -6,6 +6,8 @@ export const site = {
   name: 'PREJNI', // steht gross auf der Startseite
   role: 'Creative Director · Creative Coding · Installationen', // steht unter dem Namen
   intro: 'Creative Director für Creative Coding und Installationen.',
+  // Adresse ohne Unterverzeichnis (das steht in vite.config.js). Fuer sitemap.xml.
+  domain: 'https://pranii.github.io',
   email: 'pranverapelaj@outlook.de',
   links: [
     { label: 'E-Mail', href: 'mailto:pranverapelaj@outlook.de' },
